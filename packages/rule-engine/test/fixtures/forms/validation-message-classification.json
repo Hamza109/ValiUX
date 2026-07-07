@@ -1,0 +1,48 @@
+{
+  "interactive": {
+    "fileId": "file-form",
+    "rootNodeId": "204:100",
+    "hierarchyRootNodeId": "204:100",
+    "classifiedComponents": [
+      {
+        "nodeId": "204:110",
+        "componentType": "input_field",
+        "name": "Email",
+        "parentNodeId": "204:100",
+        "classificationMethod": "heuristic",
+        "formGroupId": "fg-5"
+      },
+      {
+        "nodeId": "204:120",
+        "componentType": "input_field",
+        "name": "Password",
+        "parentNodeId": "204:100",
+        "classificationMethod": "heuristic",
+        "formGroupId": "fg-5"
+      }
+    ],
+    "formGroupings": [
+      {
+        "formGroupId": "fg-5",
+        "containerNodeId": "204:100",
+        "memberNodeIds": ["204:110", "204:120"],
+        "name": "Login Form"
+      }
+    ],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-form",
+    "rootNodeId": "204:100",
+    "hierarchyRootNodeId": "204:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-form",
+    "rootNodeId": "204:100",
+    "hierarchyRootNodeId": "204:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

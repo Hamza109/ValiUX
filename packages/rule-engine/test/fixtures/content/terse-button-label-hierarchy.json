@@ -1,0 +1,31 @@
+{
+  "fileId": "file-content",
+  "rootNodeId": "700:1000",
+  "nodes": [
+    {
+      "id": "700:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["700:1200"],
+      "depth": 0
+    },
+    {
+      "id": "700:1200",
+      "name": "Save Button",
+      "type": "FRAME",
+      "parentId": "700:1000",
+      "childIds": ["700:1210"],
+      "depth": 1
+    },
+    {
+      "id": "700:1210",
+      "name": "Button Label",
+      "type": "TEXT",
+      "parentId": "700:1200",
+      "childIds": [],
+      "depth": 2
+    }
+  ],
+  "extractedAt": "2026-07-06T00:00:00.000Z"
+}

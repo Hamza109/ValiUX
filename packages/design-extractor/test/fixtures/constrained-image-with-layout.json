@@ -1,0 +1,50 @@
+{
+  "id": "150:1500",
+  "name": "Constrained Media Frame",
+  "type": "FRAME",
+  "absoluteBoundingBox": { "x": 0, "y": 0, "width": 400, "height": 300 },
+  "children": [
+    {
+      "id": "150:1510",
+      "name": "Pinned Hero Image",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": { "x": 20, "y": 20, "width": 360, "height": 120 },
+      "constraints": { "horizontal": "LEFT_RIGHT", "vertical": "TOP" },
+      "fills": [
+        {
+          "type": "IMAGE",
+          "visible": true,
+          "imageRef": "ghi789pinned",
+          "scaleMode": "FILL"
+        }
+      ]
+    },
+    {
+      "id": "150:1520",
+      "name": "Bottom Icon",
+      "type": "VECTOR",
+      "absoluteBoundingBox": { "x": 188, "y": 250, "width": 24, "height": 24 },
+      "constraints": { "horizontal": "CENTER", "vertical": "BOTTOM" },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "color": { "r": 0.2, "g": 0.2, "b": 0.2, "a": 1 }
+        }
+      ]
+    },
+    {
+      "id": "150:1530",
+      "name": "Unconstrained Icon",
+      "type": "VECTOR",
+      "absoluteBoundingBox": { "x": 20, "y": 160, "width": 16, "height": 16 },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "color": { "r": 0.5, "g": 0.5, "b": 0.5, "a": 1 }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "version": "accessibility/v1",
+  "wcagAaNormalTextRatio": 4.5,
+  "minTouchTargetPx": 44,
+  "minBodyTextSizePx": 12,
+  "excludedTypographyRoles": ["heading", "caption"]
+}

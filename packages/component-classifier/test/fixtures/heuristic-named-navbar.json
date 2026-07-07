@@ -1,0 +1,24 @@
+{
+  "description": "Heuristic-named navbar frame",
+  "rootNodeId": "201:1000",
+  "instances": [],
+  "definitions": [],
+  "hierarchyNodes": [
+    {
+      "id": "201:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["201:1100"],
+      "depth": 0
+    },
+    {
+      "id": "201:1100",
+      "name": "Top Navigation Bar",
+      "type": "FRAME",
+      "parentId": "201:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

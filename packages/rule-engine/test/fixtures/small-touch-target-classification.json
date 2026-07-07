@@ -1,0 +1,39 @@
+{
+  "interactive": {
+    "fileId": "file-touch",
+    "rootNodeId": "70:100",
+    "hierarchyRootNodeId": "70:100",
+    "classifiedComponents": [
+      {
+        "nodeId": "70:110",
+        "componentType": "button",
+        "name": "Small Button",
+        "parentNodeId": "70:100",
+        "classificationMethod": "heuristic"
+      },
+      {
+        "nodeId": "70:120",
+        "componentType": "input_field",
+        "name": "Small Input",
+        "parentNodeId": "70:100",
+        "classificationMethod": "heuristic"
+      }
+    ],
+    "formGroupings": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-touch",
+    "rootNodeId": "70:100",
+    "hierarchyRootNodeId": "70:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-touch",
+    "rootNodeId": "70:100",
+    "hierarchyRootNodeId": "70:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

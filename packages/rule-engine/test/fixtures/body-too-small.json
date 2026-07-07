@@ -1,0 +1,17 @@
+{
+  "fileId": "file-small",
+  "rootNodeId": "40:100",
+  "hierarchyRootNodeId": "40:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "40:110",
+      "name": "Body Copy",
+      "parentNodeId": "40:100",
+      "fontFamily": "Inter",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "characters": "This body text is too small to read comfortably."
+    }
+  ]
+}

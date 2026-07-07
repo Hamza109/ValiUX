@@ -1,0 +1,10 @@
+{
+  "fixture": "low-contrast-pair.json",
+  "expectedFindings": [
+    {
+      "ruleId": "color.contrast.below_wcag_aa",
+      "category": "Colors",
+      "nodeIds": ["30:110"]
+    }
+  ]
+}

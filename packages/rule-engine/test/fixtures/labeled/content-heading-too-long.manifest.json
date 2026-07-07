@@ -1,0 +1,12 @@
+{
+  "fixtures": {
+    "typography": "content/overlong-heading-typography.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "content.clarity.heading_too_long",
+      "category": "Content",
+      "nodeIds": ["700:1410"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "fixtures": {
+    "classification": "heuristics/multiple-primary-ctas-classification.json",
+    "colors": "heuristics/multiple-primary-ctas-colors.json",
+    "typography": "heuristics/multiple-primary-ctas-typography.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "heuristics.cognitive_load.multiple_primary_ctas",
+      "category": "UX Heuristics",
+      "nodeIds": ["900:1330"]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "rootNodeId": "304:1000",
+  "instances": [
+    {
+      "instanceNodeId": "304:1100",
+      "name": "Info Banner",
+      "componentId": "304:3000",
+      "parentNodeId": "304:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "304:3000",
+      "name": "Alert / Banner",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "304:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["304:1100"],
+      "depth": 0
+    },
+    {
+      "id": "304:1100",
+      "name": "Info Banner",
+      "type": "FRAME",
+      "parentId": "304:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "mediaEntries": []
+}

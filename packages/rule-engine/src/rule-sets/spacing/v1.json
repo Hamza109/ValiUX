@@ -1,0 +1,6 @@
+{
+  "version": "spacing/v1",
+  "allowedSpacingScale": [4, 8, 12, 16, 24, 32, 48],
+  "maxSpacingDeltaPx": 0,
+  "requireSymmetricPadding": false
+}

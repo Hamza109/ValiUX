@@ -1,0 +1,39 @@
+{
+  "interactive": {
+    "fileId": "file-consistency",
+    "rootNodeId": "800:1000",
+    "hierarchyRootNodeId": "800:1000",
+    "classifiedComponents": [
+      {
+        "nodeId": "800:1510",
+        "componentType": "input_field",
+        "name": "Input A",
+        "parentNodeId": "800:1000",
+        "classificationMethod": "heuristic"
+      },
+      {
+        "nodeId": "800:1520",
+        "componentType": "input_field",
+        "name": "Input B",
+        "parentNodeId": "800:1000",
+        "classificationMethod": "heuristic"
+      }
+    ],
+    "formGroupings": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-consistency",
+    "rootNodeId": "800:1000",
+    "hierarchyRootNodeId": "800:1000",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-consistency",
+    "rootNodeId": "800:1000",
+    "hierarchyRootNodeId": "800:1000",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

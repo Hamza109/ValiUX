@@ -1,0 +1,35 @@
+{
+  "fileId": "file-vh",
+  "rootNodeId": "630:1000",
+  "hierarchyRootNodeId": "630:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "630:1111",
+      "name": "Body Copy",
+      "parentNodeId": "630:1110",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "characters": "Card one content"
+    },
+    {
+      "nodeId": "630:1121",
+      "name": "Body Copy",
+      "parentNodeId": "630:1120",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "characters": "Card two content"
+    },
+    {
+      "nodeId": "630:1131",
+      "name": "Body Copy",
+      "parentNodeId": "630:1130",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "characters": "Card three content"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "rootNodeId": "303:1000",
+  "instances": [
+    {
+      "instanceNodeId": "303:1100",
+      "name": "Filter Chip",
+      "componentId": "303:3000",
+      "parentNodeId": "303:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "303:3000",
+      "name": "Chip / Filter",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "303:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["303:1100"],
+      "depth": 0
+    },
+    {
+      "id": "303:1100",
+      "name": "Filter Chip",
+      "type": "FRAME",
+      "parentId": "303:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "mediaEntries": []
+}

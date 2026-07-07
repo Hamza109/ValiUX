@@ -1,0 +1,85 @@
+@startuml system-architecture
+title AI UX Validator Platform - Phase 1 System Architecture
+skinparam backgroundColor #FEFEFE
+skinparam componentStyle rectangle
+
+package "Client Tier" {
+  [Web Browser\nResponsive SPA\n(GR-010)] as WebClient
+}
+
+package "Application Tier (PROPOSED)" {
+  [API Gateway / BFF\nAuth, validation, routing\n(GR-020, GR-021)] as Gateway
+  [Auth Service\n(BRD §7.1, GR-030)] as AuthSvc
+  [Validation Orchestrator\nJob pipeline\n(BRD §14)] as Orchestrator
+  [Reporting Service\n(BRD §7.9)] as ReportSvc
+  [Export Service\nPDF / JSON\n(BRD §7.9)] as ExportSvc
+}
+
+package "Domain Processing Tier" {
+  [Figma Connector\nAdapter layer\n(BRD §7.2, §12)] as FigmaConn
+  [Design Extraction\n(BRD §7.3)] as ExtractSvc
+  [Component Classification\n(BRD §7.4)] as ClassifySvc
+  [Rule Validation Engine\nModular validators\n(BRD §7.5, §9)] as RuleEngine
+  [AI UX Review Service\n(BRD §7.6, §10)] as AISvc
+  [Scoring Engine\n(BRD §7.7)] as ScoreSvc
+}
+
+package "Data Tier (PROPOSED)" {
+  database "Primary Database\nUsers, jobs, reports" as DB
+  queue "Job Queue / Cache\n(PROPOSED)" as Queue
+  storage "Ephemeral Object Storage\nDesign snapshots TTL\n(BRD §8 Security)" as ObjectStore
+}
+
+package "External Systems" {
+  cloud "Figma REST API\n(BRD §7.2)" as FigmaAPI
+  cloud "AI Provider API\n(OQ-02: NOT EVIDENCED)" as AIProvider
+  cloud "Identity Provider\n(OQ-01: NOT EVIDENCED)" as IdP
+}
+
+package "Operations (PROPOSED)" {
+  [Logging & Monitoring\n(BRD §8, GR-080)] as Ops
+}
+
+WebClient --> Gateway : HTTPS (encrypted, BRD §8)
+Gateway --> AuthSvc
+Gateway --> Orchestrator
+Gateway --> ReportSvc
+Gateway --> ExportSvc
+
+AuthSvc --> IdP : Auth protocol\n(PROPOSED adapter)
+AuthSvc --> DB
+
+Orchestrator --> Queue : Enqueue jobs
+Orchestrator --> FigmaConn
+Orchestrator --> ExtractSvc
+Orchestrator --> ClassifySvc
+Orchestrator --> RuleEngine
+Orchestrator --> AISvc
+Orchestrator --> ScoreSvc
+Orchestrator --> DB
+Orchestrator --> ObjectStore : Ephemeral design cache
+
+FigmaConn --> FigmaAPI : Secure API token\n(BRD §8)
+AISvc --> AIProvider : Grounded prompts\n(BRD §10, §12)
+
+ReportSvc --> DB
+ExportSvc --> ReportSvc
+ExportSvc --> ObjectStore
+
+Gateway --> Ops
+Orchestrator --> Ops
+FigmaConn --> Ops
+AISvc --> Ops
+
+note right of FigmaConn
+  Abstracts Figma API
+  per BRD §12 mitigation
+end note
+
+note bottom of ObjectStore
+  No permanent customer
+  Figma storage without consent
+  (BRD §8 Security)
+end note
+
+@enduml

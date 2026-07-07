@@ -1,0 +1,18 @@
+{
+  "fileId": "file-display",
+  "rootNodeId": "60:100",
+  "hierarchyRootNodeId": "60:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "60:110",
+      "name": "Body Copy",
+      "parentNodeId": "60:100",
+      "fontFamily": "Pacifico",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "lineHeight": { "value": 24, "unit": "PIXELS" },
+      "characters": "This is a long body paragraph written in a decorative display font that should not be used for extended reading content because it reduces legibility significantly."
+    }
+  ]
+}

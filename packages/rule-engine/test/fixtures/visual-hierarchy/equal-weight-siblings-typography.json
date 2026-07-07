@@ -1,0 +1,26 @@
+{
+  "fileId": "file-vh",
+  "rootNodeId": "620:1000",
+  "hierarchyRootNodeId": "620:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "620:1110",
+      "name": "Section Heading",
+      "parentNodeId": "620:1100",
+      "fontFamily": "Inter",
+      "fontSize": 24,
+      "fontWeight": 700,
+      "characters": "Overview"
+    },
+    {
+      "nodeId": "620:1120",
+      "name": "Subheading Title",
+      "parentNodeId": "620:1100",
+      "fontFamily": "Inter",
+      "fontSize": 24,
+      "fontWeight": 700,
+      "characters": "Details"
+    }
+  ]
+}

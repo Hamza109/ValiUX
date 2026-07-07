@@ -1,0 +1,14 @@
+{
+  "fixtures": {
+    "classification": "consistency/typography-application-classification.json",
+    "variablesComponents": "consistency/token-mismatch-variables.json",
+    "typography": "consistency/typography-application-typography.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "consistency.typography.application_mismatch",
+      "category": "Consistency",
+      "nodeIds": ["800:1320"]
+    }
+  ]
+}

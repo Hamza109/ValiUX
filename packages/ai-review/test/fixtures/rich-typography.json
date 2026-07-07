@@ -1,0 +1,44 @@
+{
+  "fileId": "file-ai-review",
+  "rootNodeId": "950:1000",
+  "hierarchyRootNodeId": "950:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "950:1100",
+      "name": "Hero Heading",
+      "parentNodeId": "950:1000",
+      "fontFamily": "Inter",
+      "fontSize": 32,
+      "fontWeight": 700,
+      "characters": "Welcome back"
+    },
+    {
+      "nodeId": "950:1110",
+      "name": "Body Copy",
+      "parentNodeId": "950:1000",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "characters": "Review your recent activity and continue where you left off."
+    },
+    {
+      "nodeId": "950:1120",
+      "name": "Primary CTA Label",
+      "parentNodeId": "950:1000",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "characters": "Continue"
+    },
+    {
+      "nodeId": "950:1130",
+      "name": "Secondary Label",
+      "parentNodeId": "950:1000",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "characters": "View details"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "description": "Card component instance",
+  "rootNodeId": "204:1000",
+  "instances": [
+    {
+      "instanceNodeId": "204:1100",
+      "name": "Product Card",
+      "componentId": "204:3000",
+      "parentNodeId": "204:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "204:3000",
+      "name": "Card / Default",
+      "nodeType": "COMPONENT",
+      "key": "card-default"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "204:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["204:1100"],
+      "depth": 0
+    },
+    {
+      "id": "204:1100",
+      "name": "Product Card",
+      "type": "FRAME",
+      "parentId": "204:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "fileId": "file-consistency",
+  "rootNodeId": "800:1000",
+  "hierarchyRootNodeId": "800:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "bindings": [
+    {
+      "nodeId": "800:1110",
+      "propertyPath": "fills",
+      "variableId": "VariableID:800:1",
+      "resolvedValue": { "r": 0.1, "g": 0.2, "b": 0.9, "a": 1 }
+    },
+    {
+      "nodeId": "800:1120",
+      "propertyPath": "fills",
+      "variableId": "VariableID:800:2",
+      "resolvedValue": { "r": 0.9, "g": 0.2, "b": 0.1, "a": 1 }
+    }
+  ],
+  "instances": [
+    {
+      "instanceNodeId": "800:1110",
+      "name": "Primary Button A",
+      "componentId": "800:3000",
+      "parentNodeId": "800:1000",
+      "overrides": []
+    },
+    {
+      "instanceNodeId": "800:1120",
+      "name": "Primary Button B",
+      "componentId": "800:3000",
+      "parentNodeId": "800:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "800:3000",
+      "name": "Button / Primary",
+      "nodeType": "COMPONENT"
+    }
+  ]
+}

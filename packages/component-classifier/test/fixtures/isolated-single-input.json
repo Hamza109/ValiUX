@@ -1,0 +1,38 @@
+{
+  "description": "Single input field without form grouping",
+  "rootNodeId": "105:1000",
+  "instances": [
+    {
+      "instanceNodeId": "105:1100",
+      "name": "Search",
+      "componentId": "105:3000",
+      "parentNodeId": "105:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "105:3000",
+      "name": "Search Field",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "105:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["105:1100"],
+      "depth": 0
+    },
+    {
+      "id": "105:1100",
+      "name": "Search",
+      "type": "FRAME",
+      "parentId": "105:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

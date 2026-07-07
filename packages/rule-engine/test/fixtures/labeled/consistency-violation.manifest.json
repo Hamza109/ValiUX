@@ -1,0 +1,10 @@
+{
+  "fixture": "inconsistent-label-fonts.json",
+  "expectedFindings": [
+    {
+      "ruleId": "typography.consistency.mixed_families",
+      "category": "Typography",
+      "nodeIds": ["30:110", "30:120"]
+    }
+  ]
+}

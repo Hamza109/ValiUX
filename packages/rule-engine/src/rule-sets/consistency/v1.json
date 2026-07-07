@@ -1,0 +1,11 @@
+{
+  "version": "consistency/v1",
+  "minInstancesForComparison": 2,
+  "typographySizeTolerancePx": 1,
+  "typographyWeightTolerance": 100,
+  "colorHexTolerance": 0,
+  "spacingTolerancePx": 2,
+  "dimensionTolerancePx": 4,
+  "radiusTolerancePx": 2,
+  "variantOverrideTypes": ["VARIANT"]
+}

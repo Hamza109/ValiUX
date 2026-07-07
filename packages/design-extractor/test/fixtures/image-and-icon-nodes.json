@@ -1,0 +1,42 @@
+{
+  "id": "120:1200",
+  "name": "Media Frame",
+  "type": "FRAME",
+  "absoluteBoundingBox": { "x": 0, "y": 0, "width": 375, "height": 200 },
+  "children": [
+    {
+      "id": "120:1210",
+      "name": "Hero Image",
+      "type": "IMAGE",
+      "absoluteBoundingBox": { "x": 16, "y": 16, "width": 343, "height": 120 },
+      "fills": [
+        {
+          "type": "IMAGE",
+          "visible": true,
+          "imageRef": "abc123hero",
+          "scaleMode": "FILL"
+        }
+      ],
+      "exportSettings": [
+        {
+          "suffix": "",
+          "format": "PNG",
+          "constraint": { "type": "SCALE", "value": 2 }
+        }
+      ]
+    },
+    {
+      "id": "120:1220",
+      "name": "Search Icon",
+      "type": "VECTOR",
+      "absoluteBoundingBox": { "x": 16, "y": 152, "width": 24, "height": 24 },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "color": { "r": 0, "g": 0, "b": 0, "a": 1 }
+        }
+      ]
+    }
+  ]
+}

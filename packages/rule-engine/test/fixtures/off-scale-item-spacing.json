@@ -1,0 +1,25 @@
+{
+  "fileId": "file-spacing",
+  "rootNodeId": "70:100",
+  "hierarchyRootNodeId": "70:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "70:110",
+      "name": "Stack",
+      "parentNodeId": "70:100",
+      "x": 0,
+      "y": 0,
+      "width": 200,
+      "height": 120,
+      "autoLayout": {
+        "layoutMode": "VERTICAL",
+        "paddingTop": 8,
+        "paddingRight": 8,
+        "paddingBottom": 8,
+        "paddingLeft": 8,
+        "itemSpacing": 7
+      }
+    }
+  ]
+}

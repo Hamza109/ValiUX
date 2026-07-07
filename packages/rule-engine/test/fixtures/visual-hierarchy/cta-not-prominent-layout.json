@@ -1,0 +1,26 @@
+{
+  "fileId": "file-vh",
+  "rootNodeId": "610:1000",
+  "hierarchyRootNodeId": "610:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "610:1110",
+      "name": "Primary CTA",
+      "parentNodeId": "610:1100",
+      "x": 0,
+      "y": 0,
+      "width": 120,
+      "height": 40
+    },
+    {
+      "nodeId": "610:1120",
+      "name": "Secondary Action",
+      "parentNodeId": "610:1100",
+      "x": 136,
+      "y": 0,
+      "width": 120,
+      "height": 40
+    }
+  ]
+}

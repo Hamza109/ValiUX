@@ -1,0 +1,12 @@
+{
+  "fixtures": {
+    "typography": "content/unexpanded-abbreviation-label-typography.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "content.clarity.abbreviation_unexpanded",
+      "category": "Content",
+      "nodeIds": ["700:1610"]
+    }
+  ]
+}

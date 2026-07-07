@@ -1,0 +1,17 @@
+{
+  "fileId": "file-btn",
+  "rootNodeId": "300:100",
+  "hierarchyRootNodeId": "300:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "300:110",
+      "name": "Small CTA",
+      "parentNodeId": "300:100",
+      "x": 0,
+      "y": 0,
+      "width": 60,
+      "height": 28
+    }
+  ]
+}

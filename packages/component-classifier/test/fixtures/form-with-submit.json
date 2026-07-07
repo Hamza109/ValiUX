@@ -1,0 +1,86 @@
+{
+  "description": "Form container with two inputs and submit button",
+  "rootNodeId": "104:1000",
+  "instances": [
+    {
+      "instanceNodeId": "104:1110",
+      "name": "Email",
+      "componentId": "104:3000",
+      "parentNodeId": "104:1100",
+      "overrides": []
+    },
+    {
+      "instanceNodeId": "104:1120",
+      "name": "Password",
+      "componentId": "104:3100",
+      "parentNodeId": "104:1100",
+      "overrides": []
+    },
+    {
+      "instanceNodeId": "104:1130",
+      "name": "Submit",
+      "componentId": "104:3200",
+      "parentNodeId": "104:1100",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "104:3000",
+      "name": "TextField / Email",
+      "nodeType": "COMPONENT"
+    },
+    {
+      "componentNodeId": "104:3100",
+      "name": "Input / Password",
+      "nodeType": "COMPONENT"
+    },
+    {
+      "componentNodeId": "104:3200",
+      "name": "Button / Submit",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "104:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["104:1100"],
+      "depth": 0
+    },
+    {
+      "id": "104:1100",
+      "name": "Login Form",
+      "type": "FRAME",
+      "parentId": "104:1000",
+      "childIds": ["104:1110", "104:1120", "104:1130"],
+      "depth": 1
+    },
+    {
+      "id": "104:1110",
+      "name": "Email",
+      "type": "FRAME",
+      "parentId": "104:1100",
+      "childIds": [],
+      "depth": 2
+    },
+    {
+      "id": "104:1120",
+      "name": "Password",
+      "type": "FRAME",
+      "parentId": "104:1100",
+      "childIds": [],
+      "depth": 2
+    },
+    {
+      "id": "104:1130",
+      "name": "Submit",
+      "type": "FRAME",
+      "parentId": "104:1100",
+      "childIds": [],
+      "depth": 2
+    }
+  ]
+}

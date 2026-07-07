@@ -1,0 +1,24 @@
+{
+  "id": "100:1000",
+  "name": "Sparse Wireframe",
+  "type": "FRAME",
+  "children": [
+    {
+      "id": "100:1010",
+      "name": "Placeholder Group",
+      "type": "GROUP",
+      "children": [
+        {
+          "id": "100:1011",
+          "name": "Unpositioned Label",
+          "type": "TEXT"
+        }
+      ]
+    },
+    {
+      "id": "100:1020",
+      "name": "Empty Frame",
+      "type": "FRAME"
+    }
+  ]
+}

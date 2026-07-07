@@ -1,0 +1,36 @@
+{
+  "id": "50:500",
+  "name": "Contrast Frame",
+  "type": "FRAME",
+  "backgroundColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+  },
+  "children": [
+    {
+      "id": "50:510",
+      "name": "Title",
+      "type": "TEXT",
+      "characters": "Contrast Title",
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 24,
+        "fontWeight": 700
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "color": {
+            "r": 0.1,
+            "g": 0.1,
+            "b": 0.1,
+            "a": 1
+          }
+        }
+      ]
+    }
+  ]
+}

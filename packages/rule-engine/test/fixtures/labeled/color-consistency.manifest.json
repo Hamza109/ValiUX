@@ -1,0 +1,10 @@
+{
+  "fixture": "mixed-primary-blues.json",
+  "expectedFindings": [
+    {
+      "ruleId": "color.consistency.mixed_values",
+      "category": "Colors",
+      "nodeIds": ["10:110", "10:120"]
+    }
+  ]
+}

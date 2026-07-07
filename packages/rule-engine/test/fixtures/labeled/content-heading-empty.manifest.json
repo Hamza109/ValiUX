@@ -1,0 +1,12 @@
+{
+  "fixtures": {
+    "typography": "content/empty-heading-typography.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "content.clarity.heading_empty",
+      "category": "Content",
+      "nodeIds": ["700:1310"]
+    }
+  ]
+}

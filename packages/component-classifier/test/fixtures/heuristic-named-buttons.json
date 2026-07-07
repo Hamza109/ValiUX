@@ -1,0 +1,24 @@
+{
+  "description": "Heuristic-named button frame without component instance",
+  "rootNodeId": "101:1000",
+  "instances": [],
+  "definitions": [],
+  "hierarchyNodes": [
+    {
+      "id": "101:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["101:1100"],
+      "depth": 0
+    },
+    {
+      "id": "101:1100",
+      "name": "Primary Button",
+      "type": "FRAME",
+      "parentId": "101:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

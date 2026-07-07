@@ -1,0 +1,59 @@
+{
+  "description": "Modal overlay with large parent coverage",
+  "rootNodeId": "206:1000",
+  "instances": [
+    {
+      "instanceNodeId": "206:1100",
+      "name": "Fullscreen Overlay",
+      "componentId": "206:3000",
+      "parentNodeId": "206:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "206:3000",
+      "name": "Modal / Overlay",
+      "nodeType": "COMPONENT",
+      "key": "modal-overlay"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "206:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["206:1100"],
+      "depth": 0
+    },
+    {
+      "id": "206:1100",
+      "name": "Fullscreen Overlay",
+      "type": "FRAME",
+      "parentId": "206:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "layoutEntries": [
+    {
+      "nodeId": "206:1000",
+      "name": "Screen",
+      "parentNodeId": null,
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 812
+    },
+    {
+      "nodeId": "206:1100",
+      "name": "Fullscreen Overlay",
+      "parentNodeId": "206:1000",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 780
+    }
+  ]
+}

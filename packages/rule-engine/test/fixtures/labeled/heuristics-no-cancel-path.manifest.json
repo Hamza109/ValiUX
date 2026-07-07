@@ -1,0 +1,14 @@
+{
+  "fixtures": {
+    "classification": "heuristics/destructive-unmarked-classification.json",
+    "colors": "heuristics/destructive-unmarked-colors.json",
+    "typography": "heuristics/destructive-unmarked-typography.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "heuristics.error_prevention.no_cancel_path",
+      "category": "UX Heuristics",
+      "nodeIds": ["900:1110"]
+    }
+  ]
+}

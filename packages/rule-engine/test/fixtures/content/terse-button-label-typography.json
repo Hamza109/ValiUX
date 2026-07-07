@@ -1,0 +1,17 @@
+{
+  "fileId": "file-content",
+  "rootNodeId": "700:1000",
+  "hierarchyRootNodeId": "700:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "700:1210",
+      "name": "Button Label",
+      "parentNodeId": "700:1200",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "characters": "X"
+    }
+  ]
+}

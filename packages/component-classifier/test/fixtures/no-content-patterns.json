@@ -1,0 +1,24 @@
+{
+  "rootNodeId": "309:1000",
+  "instances": [],
+  "definitions": [],
+  "hierarchyNodes": [
+    {
+      "id": "309:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["309:1100"],
+      "depth": 0
+    },
+    {
+      "id": "309:1100",
+      "name": "Body Copy",
+      "type": "FRAME",
+      "parentId": "309:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "mediaEntries": []
+}

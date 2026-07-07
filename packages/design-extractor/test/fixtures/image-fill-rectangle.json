@@ -1,0 +1,22 @@
+{
+  "id": "130:1300",
+  "name": "Image Fill Card",
+  "type": "FRAME",
+  "absoluteBoundingBox": { "x": 0, "y": 0, "width": 320, "height": 180 },
+  "children": [
+    {
+      "id": "130:1310",
+      "name": "Card Background",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": { "x": 0, "y": 0, "width": 320, "height": 180 },
+      "fills": [
+        {
+          "type": "IMAGE",
+          "visible": true,
+          "imageRef": "def456card",
+          "scaleMode": "CROP"
+        }
+      ]
+    }
+  ]
+}

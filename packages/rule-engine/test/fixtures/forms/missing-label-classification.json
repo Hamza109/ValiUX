@@ -1,0 +1,40 @@
+{
+  "interactive": {
+    "fileId": "file-form",
+    "rootNodeId": "200:100",
+    "hierarchyRootNodeId": "200:100",
+    "classifiedComponents": [
+      {
+        "nodeId": "200:110",
+        "componentType": "input_field",
+        "name": "Username",
+        "parentNodeId": "200:100",
+        "classificationMethod": "heuristic",
+        "formGroupId": "fg-1"
+      }
+    ],
+    "formGroupings": [
+      {
+        "formGroupId": "fg-1",
+        "containerNodeId": "200:100",
+        "memberNodeIds": ["200:110"],
+        "name": "Signup Form"
+      }
+    ],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-form",
+    "rootNodeId": "200:100",
+    "hierarchyRootNodeId": "200:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-form",
+    "rootNodeId": "200:100",
+    "hierarchyRootNodeId": "200:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

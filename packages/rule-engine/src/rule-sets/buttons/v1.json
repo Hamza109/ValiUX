@@ -1,0 +1,9 @@
+{
+  "version": "buttons/v1",
+  "minButtonWidthPx": 80,
+  "minButtonHeightPx": 36,
+  "radiusTolerancePx": 2,
+  "ctaMinContrastRatio": 3,
+  "disabledVariantNames": ["disabled", "inactive"],
+  "hoverVariantNames": ["hover", "pressed", "active"]
+}

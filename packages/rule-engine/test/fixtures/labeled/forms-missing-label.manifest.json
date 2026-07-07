@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "forms/missing-label-classification.json",
+    "hierarchy": "forms/missing-label-hierarchy.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "forms.label.missing",
+      "category": "Forms",
+      "nodeIds": ["200:110"]
+    }
+  ]
+}

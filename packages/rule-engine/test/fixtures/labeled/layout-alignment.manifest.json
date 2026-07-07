@@ -1,0 +1,10 @@
+{
+  "fixture": "sibling-misalignment.json",
+  "expectedFindings": [
+    {
+      "ruleId": "layout.alignment.sibling_misalignment",
+      "category": "Layout",
+      "nodeIds": ["10:110", "10:120"]
+    }
+  ]
+}

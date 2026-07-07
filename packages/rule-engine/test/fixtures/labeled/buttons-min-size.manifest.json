@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "buttons/small-button-classification.json",
+    "layout": "buttons/small-button-layout.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "buttons.size.below_minimum",
+      "category": "Buttons",
+      "nodeIds": ["300:110"]
+    }
+  ]
+}

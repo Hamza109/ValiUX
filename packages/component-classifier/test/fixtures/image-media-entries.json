@@ -1,0 +1,33 @@
+{
+  "rootNodeId": "306:1000",
+  "instances": [],
+  "definitions": [],
+  "hierarchyNodes": [
+    {
+      "id": "306:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["306:1100"],
+      "depth": 0
+    },
+    {
+      "id": "306:1100",
+      "name": "Hero Image",
+      "type": "FRAME",
+      "parentId": "306:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "mediaEntries": [
+    {
+      "nodeId": "306:1100",
+      "name": "Hero Image",
+      "parentNodeId": "306:1000",
+      "mediaKind": "image",
+      "width": 320,
+      "height": 180
+    }
+  ]
+}

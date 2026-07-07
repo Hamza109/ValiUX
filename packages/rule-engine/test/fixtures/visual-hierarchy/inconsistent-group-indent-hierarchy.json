@@ -1,0 +1,71 @@
+{
+  "fileId": "file-vh",
+  "rootNodeId": "640:1000",
+  "nodes": [
+    {
+      "id": "640:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["640:1100"],
+      "depth": 0
+    },
+    {
+      "id": "640:1100",
+      "name": "Settings Page",
+      "type": "FRAME",
+      "parentId": "640:1000",
+      "childIds": ["640:1110", "640:1120", "640:1130"],
+      "depth": 1
+    },
+    {
+      "id": "640:1110",
+      "name": "Profile Group",
+      "type": "FRAME",
+      "parentId": "640:1100",
+      "childIds": ["640:1111"],
+      "depth": 2
+    },
+    {
+      "id": "640:1111",
+      "name": "Profile Field",
+      "type": "FRAME",
+      "parentId": "640:1110",
+      "childIds": [],
+      "depth": 3
+    },
+    {
+      "id": "640:1120",
+      "name": "Security Group",
+      "type": "FRAME",
+      "parentId": "640:1100",
+      "childIds": ["640:1121"],
+      "depth": 2
+    },
+    {
+      "id": "640:1121",
+      "name": "Security Field",
+      "type": "FRAME",
+      "parentId": "640:1120",
+      "childIds": [],
+      "depth": 3
+    },
+    {
+      "id": "640:1130",
+      "name": "Billing Group",
+      "type": "FRAME",
+      "parentId": "640:1100",
+      "childIds": ["640:1131"],
+      "depth": 3
+    },
+    {
+      "id": "640:1131",
+      "name": "Billing Field",
+      "type": "FRAME",
+      "parentId": "640:1130",
+      "childIds": [],
+      "depth": 4
+    }
+  ],
+  "extractedAt": "2026-07-06T00:00:00.000Z"
+}

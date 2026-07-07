@@ -1,0 +1,72 @@
+{
+  "nodes": {
+    "10:100": {
+      "document": {
+        "id": "10:100",
+        "name": "Typography Frame",
+        "type": "FRAME",
+        "children": [
+          {
+            "id": "10:110",
+            "name": "Heading",
+            "type": "TEXT",
+            "characters": "Welcome Back",
+            "style": {
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": 700,
+              "lineHeightPx": 40,
+              "letterSpacing": -0.5,
+              "textAlignHorizontal": "LEFT",
+              "textAlignVertical": "TOP",
+              "textDecoration": "NONE",
+              "textCase": "ORIGINAL"
+            }
+          },
+          {
+            "id": "10:120",
+            "name": "Primary Button",
+            "type": "FRAME",
+            "children": [
+              {
+                "id": "10:121",
+                "name": "Button Label",
+                "type": "TEXT",
+                "characters": "Get Started",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": 600,
+                  "lineHeightPx": 24,
+                  "textAlignHorizontal": "CENTER",
+                  "textAlignVertical": "CENTER"
+                }
+              }
+            ]
+          },
+          {
+            "id": "10:130",
+            "name": "Email Input",
+            "type": "FRAME",
+            "children": [
+              {
+                "id": "10:131",
+                "name": "Placeholder",
+                "type": "TEXT",
+                "characters": "you@example.com",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": 400,
+                  "lineHeightPx": 20,
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

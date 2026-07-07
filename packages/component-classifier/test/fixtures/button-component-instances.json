@@ -1,0 +1,39 @@
+{
+  "description": "Design-system Button component instance",
+  "rootNodeId": "100:1000",
+  "instances": [
+    {
+      "instanceNodeId": "100:1100",
+      "name": "Primary Button",
+      "componentId": "100:3000",
+      "parentNodeId": "100:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "100:3000",
+      "name": "Button / Primary",
+      "nodeType": "COMPONENT",
+      "key": "button-primary"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "100:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["100:1100"],
+      "depth": 0
+    },
+    {
+      "id": "100:1100",
+      "name": "Primary Button",
+      "type": "FRAME",
+      "parentId": "100:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

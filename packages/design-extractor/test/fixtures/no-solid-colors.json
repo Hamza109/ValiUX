@@ -1,0 +1,23 @@
+{
+  "id": "60:600",
+  "name": "Wireframe Frame",
+  "type": "FRAME",
+  "children": [
+    {
+      "id": "60:610",
+      "name": "Outline Box",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "60:620",
+      "name": "Placeholder",
+      "type": "RECTANGLE"
+    }
+  ]
+}

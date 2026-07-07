@@ -1,0 +1,35 @@
+{
+  "fileId": "file-vh",
+  "rootNodeId": "640:1000",
+  "hierarchyRootNodeId": "640:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "640:1110",
+      "name": "Profile Group",
+      "parentNodeId": "640:1100",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "nodeId": "640:1120",
+      "name": "Security Group",
+      "parentNodeId": "640:1100",
+      "x": 0,
+      "y": 140,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "nodeId": "640:1130",
+      "name": "Billing Group",
+      "parentNodeId": "640:1100",
+      "x": 24,
+      "y": 280,
+      "width": 320,
+      "height": 120
+    }
+  ]
+}

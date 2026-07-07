@@ -1,0 +1,33 @@
+{
+  "interactive": {
+    "fileId": "file-btn",
+    "rootNodeId": "300:100",
+    "hierarchyRootNodeId": "300:100",
+    "classifiedComponents": [
+      {
+        "nodeId": "300:110",
+        "componentType": "button",
+        "name": "Small CTA",
+        "parentNodeId": "300:100",
+        "classificationMethod": "heuristic",
+        "componentId": "300:2000"
+      }
+    ],
+    "formGroupings": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-btn",
+    "rootNodeId": "300:100",
+    "hierarchyRootNodeId": "300:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-btn",
+    "rootNodeId": "300:100",
+    "hierarchyRootNodeId": "300:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "navigation/tab-nav-classification.json",
+    "hierarchy": "navigation/missing-nav-active-state-hierarchy.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "navigation.active_state.missing",
+      "category": "Navigation",
+      "nodeIds": ["500:1100"]
+    }
+  ]
+}

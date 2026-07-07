@@ -1,0 +1,52 @@
+{
+  "fixtures": [
+    {
+      "file": "button-component-instances.json",
+      "buttons": ["100:1100"],
+      "inputFields": [],
+      "formGroupings": []
+    },
+    {
+      "file": "heuristic-named-buttons.json",
+      "buttons": ["101:1100"],
+      "inputFields": [],
+      "formGroupings": []
+    },
+    {
+      "file": "input-field-instances.json",
+      "buttons": [],
+      "inputFields": ["102:1100", "102:1200"],
+      "formGroupings": []
+    },
+    {
+      "file": "form-with-submit.json",
+      "buttons": ["104:1130"],
+      "inputFields": ["104:1110", "104:1120"],
+      "formGroupings": ["104:1100"]
+    },
+    {
+      "file": "isolated-single-input.json",
+      "buttons": [],
+      "inputFields": ["105:1100"],
+      "formGroupings": []
+    },
+    {
+      "file": "nested-form-containers.json",
+      "buttons": [],
+      "inputFields": ["107:1210", "107:1220"],
+      "formGroupings": ["107:1200"]
+    },
+    {
+      "file": "no-interactive-patterns.json",
+      "buttons": [],
+      "inputFields": [],
+      "formGroupings": []
+    },
+    {
+      "file": "conflict-button-input-signals.json",
+      "buttons": [],
+      "inputFields": [],
+      "formGroupings": []
+    }
+  ]
+}

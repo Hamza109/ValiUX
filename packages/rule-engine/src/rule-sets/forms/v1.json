@@ -1,0 +1,11 @@
+{
+  "version": "forms/v1",
+  "labelSiblingSearchDepth": 2,
+  "placeholderAsLabelForbidden": true,
+  "labelNamePatterns": ["label", "lbl"],
+  "placeholderNamePatterns": ["placeholder", "hint", "enter your", "..."],
+  "requiredNamePatterns": ["required", "email", "password", "*"],
+  "requiredIndicatorPatterns": ["*", "required", "(required)"],
+  "errorVariantNames": ["error", "invalid", "danger"],
+  "validationMessagePatterns": ["error", "invalid", "helper", "hint", "must", "please"]
+}

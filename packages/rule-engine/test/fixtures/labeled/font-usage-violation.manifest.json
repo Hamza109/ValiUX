@@ -1,0 +1,10 @@
+{
+  "fixture": "display-font-body.json",
+  "expectedFindings": [
+    {
+      "ruleId": "typography.font_usage.display_on_body",
+      "category": "Typography",
+      "nodeIds": ["60:110"]
+    }
+  ]
+}

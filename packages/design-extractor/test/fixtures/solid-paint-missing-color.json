@@ -1,0 +1,18 @@
+{
+  "id": "70:700",
+  "name": "Malformed Frame",
+  "type": "FRAME",
+  "children": [
+    {
+      "id": "70:710",
+      "name": "Bad Fill",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true
+        }
+      ]
+    }
+  ]
+}

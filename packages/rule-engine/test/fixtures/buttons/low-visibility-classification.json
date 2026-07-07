@@ -1,0 +1,32 @@
+{
+  "interactive": {
+    "fileId": "file-btn",
+    "rootNodeId": "301:100",
+    "hierarchyRootNodeId": "301:100",
+    "classifiedComponents": [
+      {
+        "nodeId": "301:110",
+        "componentType": "button",
+        "name": "Ghost CTA",
+        "parentNodeId": "301:100",
+        "classificationMethod": "heuristic"
+      }
+    ],
+    "formGroupings": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-btn",
+    "rootNodeId": "301:100",
+    "hierarchyRootNodeId": "301:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-btn",
+    "rootNodeId": "301:100",
+    "hierarchyRootNodeId": "301:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

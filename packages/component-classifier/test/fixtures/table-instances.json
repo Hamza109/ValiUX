@@ -1,0 +1,38 @@
+{
+  "rootNodeId": "301:1000",
+  "instances": [
+    {
+      "instanceNodeId": "301:1100",
+      "name": "Data Table",
+      "componentId": "301:3000",
+      "parentNodeId": "301:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "301:3000",
+      "name": "Table / DataGrid",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "301:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["301:1100"],
+      "depth": 0
+    },
+    {
+      "id": "301:1100",
+      "name": "Data Table",
+      "type": "FRAME",
+      "parentId": "301:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "mediaEntries": []
+}

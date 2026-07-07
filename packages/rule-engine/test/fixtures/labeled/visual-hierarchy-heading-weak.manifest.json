@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "typography": "visual-hierarchy/weak-heading-emphasis-typography.json",
+    "hierarchy": "visual-hierarchy/weak-heading-emphasis-hierarchy.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "visual_hierarchy.emphasis.heading_too_weak",
+      "category": "Visual Hierarchy",
+      "nodeIds": ["600:1110"]
+    }
+  ]
+}

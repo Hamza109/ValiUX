@@ -1,0 +1,43 @@
+{
+  "id": "210:2100",
+  "name": "Instances Frame",
+  "type": "FRAME",
+  "absoluteBoundingBox": { "x": 0, "y": 0, "width": 375, "height": 300 },
+  "children": [
+    {
+      "id": "210:2110",
+      "name": "Card / Default",
+      "type": "INSTANCE",
+      "componentId": "210:3000",
+      "absoluteBoundingBox": { "x": 16, "y": 16, "width": 343, "height": 120 },
+      "componentProperties": {
+        "Title#210:1": {
+          "type": "TEXT",
+          "value": "Welcome back"
+        },
+        "ShowIcon#210:2": {
+          "type": "BOOLEAN",
+          "value": true
+        },
+        "Avatar#210:3": {
+          "type": "INSTANCE_SWAP",
+          "value": "210:3050"
+        }
+      },
+      "children": [
+        {
+          "id": "210:2111",
+          "name": "Icon",
+          "type": "VECTOR",
+          "absoluteBoundingBox": { "x": 24, "y": 24, "width": 24, "height": 24 }
+        }
+      ]
+    },
+    {
+      "id": "210:2120",
+      "name": "Detached Instance",
+      "type": "INSTANCE",
+      "absoluteBoundingBox": { "x": 16, "y": 160, "width": 100, "height": 40 }
+    }
+  ]
+}

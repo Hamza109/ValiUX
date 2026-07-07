@@ -1,0 +1,17 @@
+{
+  "fileId": "file-accent",
+  "rootNodeId": "20:100",
+  "hierarchyRootNodeId": "20:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "20:110",
+      "name": "Card Background",
+      "parentNodeId": "20:100",
+      "usage": "background",
+      "paintType": "SOLID",
+      "color": { "hex": "#6B7280", "rgba": { "r": 107, "g": 114, "b": 128, "a": 1 }, "opacity": 1 }
+    }
+  ],
+  "contrastPairs": []
+}

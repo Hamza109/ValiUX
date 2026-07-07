@@ -1,0 +1,38 @@
+{
+  "id": "90:900",
+  "name": "Constrained Layout",
+  "type": "FRAME",
+  "absoluteBoundingBox": { "x": 0, "y": 0, "width": 400, "height": 300 },
+  "children": [
+    {
+      "id": "90:910",
+      "name": "Pinned Left",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": { "x": 20, "y": 20, "width": 100, "height": 50 },
+      "constraints": { "horizontal": "LEFT", "vertical": "TOP" },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED"
+    },
+    {
+      "id": "90:920",
+      "name": "Stretch Horizontal",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": { "x": 20, "y": 90, "width": 360, "height": 40 },
+      "constraints": { "horizontal": "LEFT_RIGHT", "vertical": "TOP" }
+    },
+    {
+      "id": "90:930",
+      "name": "Bottom Anchored",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": { "x": 150, "y": 230, "width": 100, "height": 50 },
+      "constraints": { "horizontal": "CENTER", "vertical": "BOTTOM" }
+    },
+    {
+      "id": "90:940",
+      "name": "Scale Both",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": { "x": 300, "y": 20, "width": 80, "height": 60 },
+      "constraints": { "horizontal": "SCALE", "vertical": "SCALE" }
+    }
+  ]
+}

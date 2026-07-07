@@ -1,0 +1,14 @@
+{
+  "fixtures": {
+    "classification": "consistency/component-usage-classification.json",
+    "variablesComponents": "consistency/token-mismatch-variables.json",
+    "layout": "consistency/component-usage-layout.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "consistency.component.usage_inconsistent",
+      "category": "Consistency",
+      "nodeIds": ["800:1620"]
+    }
+  ]
+}

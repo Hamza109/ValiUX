@@ -1,0 +1,14 @@
+{
+  "fixtures": {
+    "classification": "consistency/spacing-application-classification.json",
+    "variablesComponents": "consistency/token-mismatch-variables.json",
+    "layout": "consistency/spacing-application-layout.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "consistency.spacing.application_mismatch",
+      "category": "Consistency",
+      "nodeIds": ["800:1520"]
+    }
+  ]
+}

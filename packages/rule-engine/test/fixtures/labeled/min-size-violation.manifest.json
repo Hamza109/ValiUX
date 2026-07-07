@@ -1,0 +1,10 @@
+{
+  "fixture": "body-too-small.json",
+  "expectedFindings": [
+    {
+      "ruleId": "typography.min_size.body_below_threshold",
+      "category": "Typography",
+      "nodeIds": ["40:110"]
+    }
+  ]
+}

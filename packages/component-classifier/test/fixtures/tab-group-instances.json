@@ -1,0 +1,82 @@
+{
+  "description": "Tab group with active/inactive children",
+  "rootNodeId": "207:1000",
+  "instances": [
+    {
+      "instanceNodeId": "207:1100",
+      "name": "Primary Tabs",
+      "componentId": "207:3000",
+      "parentNodeId": "207:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "207:3000",
+      "name": "Tab Bar / Primary",
+      "nodeType": "COMPONENT",
+      "key": "tab-bar-primary"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "207:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["207:1100"],
+      "depth": 0
+    },
+    {
+      "id": "207:1100",
+      "name": "Primary Tabs",
+      "type": "FRAME",
+      "parentId": "207:1000",
+      "childIds": ["207:1110", "207:1120", "207:1130"],
+      "depth": 1
+    },
+    {
+      "id": "207:1110",
+      "name": "Tab Active",
+      "type": "FRAME",
+      "parentId": "207:1100",
+      "childIds": [],
+      "depth": 2
+    },
+    {
+      "id": "207:1120",
+      "name": "Tab Default",
+      "type": "FRAME",
+      "parentId": "207:1100",
+      "childIds": [],
+      "depth": 2
+    },
+    {
+      "id": "207:1130",
+      "name": "Tab Inactive",
+      "type": "FRAME",
+      "parentId": "207:1100",
+      "childIds": [],
+      "depth": 2
+    }
+  ],
+  "layoutEntries": [
+    {
+      "nodeId": "207:1100",
+      "name": "Primary Tabs",
+      "parentNodeId": "207:1000",
+      "x": 0,
+      "y": 0,
+      "width": 300,
+      "height": 48,
+      "autoLayout": {
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 8
+      }
+    }
+  ]
+}

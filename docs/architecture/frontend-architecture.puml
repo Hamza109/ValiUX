@@ -1,0 +1,124 @@
+@startuml frontend-architecture
+title AI UX Validator Platform - Phase 1 Frontend Architecture
+skinparam backgroundColor #FEFEFE
+
+package "Routing Layer (PROPOSED)" {
+  [Login Page\n(BRD §6 step 1)] as LoginPage
+  [Dashboard / Home\nURL input\n(BRD §6 step 2)] as Dashboard
+  [Validation Progress\n(BRD §6, GR-011)] as ProgressPage
+  [Report Page\nInteractive view\n(BRD §7.9)] as ReportPage
+  [Settings Page\nFigma connection\n(ASSUMPTION A-01)] as SettingsPage
+  [Not Found / Error Pages\n(GR-012)] as ErrorPages
+}
+
+package "Layout Components" {
+  [App Shell\nHeader, nav, footer] as AppShell
+  [Protected Route Guard\n(GR-030)] as RouteGuard
+  [Responsive Layout\nmobile/tablet/desktop\n(GR-010)] as ResponsiveLayout
+}
+
+package "Feature Modules" {
+  package "Auth Module" {
+    [LoginForm]
+    [AuthProvider / Session Context]
+    [useAuth hook]
+  }
+
+  package "Validation Module" {
+    [FigmaUrlInput]
+    [UrlValidationFeedback\n(BRD §7.2)]
+    [ValidationJobStatusPoller]
+    [useCreateValidation]
+    [useValidationStatus]
+  }
+
+  package "Report Module" {
+    [ExecutiveSummaryPanel\n(BRD §7.9)]
+    [ScoreOverview\n6 category scores\n(BRD §7.7)]
+    [IssuesList\nseverity filters\n(BRD §7.8)]
+    [StrengthsPanel]
+    [ImprovementAreasPanel]
+    [RecommendationsPanel]
+    [ComponentAnalysisPanel]
+    [ValidationSummaryPanel]
+    [ExportActions\nPDF / JSON\n(BRD §7.9)]
+    [useReport]
+    [useExportReport]
+  }
+
+  package "Settings Module (PROPOSED)" {
+    [FigmaTokenForm]
+    [useFigmaConnection]
+  }
+}
+
+package "Shared UI Components" {
+  [Button, Input, Card, Badge]
+  [SeverityBadge\nCritical..Informational\n(BRD §7.8)]
+  [ScoreGauge\n0-100\n(BRD §7.7)]
+  [LoadingSpinner\n(GR-011)]
+  [EmptyState\n(GR-013)]
+  [ErrorAlert\n(GR-012)]
+  [AccessibleChart / Table\n(GR-014)]
+}
+
+package "Client Services Layer (GR-001)" {
+  [API Client\nAxios instance\n(PROPOSED)] as ApiClient
+  [auth.service] as AuthService
+  [validation.service] as ValidationService
+  [report.service] as ReportService
+  [figma-connection.service] as FigmaConnectionService
+}
+
+package "State Management (PROPOSED)" {
+  [Server State\nTanStack Query] as Query
+  [Auth Session State] as AuthState
+}
+
+LoginPage --> LoginForm
+Dashboard --> FigmaUrlInput
+Dashboard --> UrlValidationFeedback
+ProgressPage --> ValidationJobStatusPoller
+ReportPage --> ExecutiveSummaryPanel
+ReportPage --> ScoreOverview
+ReportPage --> IssuesList
+ReportPage --> ExportActions
+
+RouteGuard --> AuthProvider
+AppShell --> ResponsiveLayout
+
+LoginForm --> useAuth
+FigmaUrlInput --> useCreateValidation
+ValidationJobStatusPoller --> useValidationStatus
+ExportActions --> useExportReport
+ReportPage --> useReport
+
+useAuth --> AuthService
+useCreateValidation --> ValidationService
+useValidationStatus --> ValidationService
+useReport --> ReportService
+useExportReport --> ReportService
+useFigmaConnection --> FigmaConnectionService
+
+AuthService --> ApiClient
+ValidationService --> ApiClient
+ReportService --> ApiClient
+FigmaConnectionService --> ApiClient
+
+useAuth --> AuthState
+useCreateValidation --> Query
+useValidationStatus --> Query
+useReport --> Query
+
+note right of RouteGuard
+  Business logic in services/hooks only
+  (GR-001)
+end note
+
+note bottom of ReportPage
+  Target report load < 5s (BRD §8)
+  Loading and error states required
+  (GR-011, GR-012)
+end note
+
+@enduml

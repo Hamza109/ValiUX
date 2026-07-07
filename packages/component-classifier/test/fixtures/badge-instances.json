@@ -1,0 +1,38 @@
+{
+  "rootNodeId": "302:1000",
+  "instances": [
+    {
+      "instanceNodeId": "302:1100",
+      "name": "Count Badge",
+      "componentId": "302:3000",
+      "parentNodeId": "302:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "302:3000",
+      "name": "Badge / Count",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "302:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["302:1100"],
+      "depth": 0
+    },
+    {
+      "id": "302:1100",
+      "name": "Count Badge",
+      "type": "FRAME",
+      "parentId": "302:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "mediaEntries": []
+}

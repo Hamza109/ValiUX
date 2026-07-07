@@ -1,0 +1,24 @@
+{
+  "id": "20:200",
+  "name": "Icon Only Frame",
+  "type": "FRAME",
+  "children": [
+    {
+      "id": "20:210",
+      "name": "Icon Shape",
+      "type": "RECTANGLE"
+    },
+    {
+      "id": "20:220",
+      "name": "Badge Group",
+      "type": "GROUP",
+      "children": [
+        {
+          "id": "20:221",
+          "name": "Badge Circle",
+          "type": "ELLIPSE"
+        }
+      ]
+    }
+  ]
+}

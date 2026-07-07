@@ -1,0 +1,33 @@
+{
+  "rootNodeId": "307:1000",
+  "instances": [],
+  "definitions": [],
+  "hierarchyNodes": [
+    {
+      "id": "307:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["307:1100"],
+      "depth": 0
+    },
+    {
+      "id": "307:1100",
+      "name": "Search Icon",
+      "type": "FRAME",
+      "parentId": "307:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "mediaEntries": [
+    {
+      "nodeId": "307:1100",
+      "name": "Search Icon",
+      "parentNodeId": "307:1000",
+      "mediaKind": "icon",
+      "width": 24,
+      "height": 24
+    }
+  ]
+}

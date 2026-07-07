@@ -1,0 +1,26 @@
+{
+  "fileId": "file-touch",
+  "rootNodeId": "70:100",
+  "hierarchyRootNodeId": "70:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "70:110",
+      "name": "Small Button",
+      "parentNodeId": "70:100",
+      "x": 0,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "nodeId": "70:120",
+      "name": "Small Input",
+      "parentNodeId": "70:100",
+      "x": 0,
+      "y": 40,
+      "width": 120,
+      "height": 36
+    }
+  ]
+}

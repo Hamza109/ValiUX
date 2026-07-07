@@ -1,0 +1,14 @@
+{
+  "fixtures": {
+    "classification": "navigation/tab-nav-classification.json",
+    "hierarchy": "navigation/tab-nav-hierarchy.json",
+    "typography": "navigation/inconsistent-nav-styles-typography.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "navigation.consistency.style_mismatch",
+      "category": "Navigation",
+      "nodeIds": ["500:1120"]
+    }
+  ]
+}

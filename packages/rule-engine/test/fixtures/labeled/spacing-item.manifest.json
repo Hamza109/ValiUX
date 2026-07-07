@@ -1,0 +1,10 @@
+{
+  "fixture": "off-scale-item-spacing.json",
+  "expectedFindings": [
+    {
+      "ruleId": "spacing.item.off_scale",
+      "category": "Spacing",
+      "nodeIds": ["70:110"]
+    }
+  ]
+}

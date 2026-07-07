@@ -1,0 +1,1 @@
+export const discoverabilityPrompt = `Evaluate discoverability: whether key actions and navigation paths are easy to find without prior knowledge. Note icon-only controls or hidden affordances from extraction/classification.`;

@@ -1,0 +1,31 @@
+{
+  "id": "110:1100",
+  "name": "Mixed Bounding Boxes",
+  "type": "FRAME",
+  "absoluteBoundingBox": { "x": 0, "y": 0, "width": 200, "height": 200 },
+  "children": [
+    {
+      "id": "110:1110",
+      "name": "Valid Child",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": { "x": 10, "y": 10, "width": 80, "height": 40 }
+    },
+    {
+      "id": "110:1120",
+      "name": "Missing Bounding Box",
+      "type": "RECTANGLE"
+    },
+    {
+      "id": "110:1130",
+      "name": "Zero Width",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": { "x": 50, "y": 50, "width": 0, "height": 40 }
+    },
+    {
+      "id": "110:1140",
+      "name": "Partial Box",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": { "x": 100, "y": 100, "width": 50 }
+    }
+  ]
+}

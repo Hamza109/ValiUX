@@ -1,0 +1,24 @@
+{
+  "description": "No navigation patterns — empty success",
+  "rootNodeId": "210:1000",
+  "instances": [],
+  "definitions": [],
+  "hierarchyNodes": [
+    {
+      "id": "210:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["210:1100"],
+      "depth": 0
+    },
+    {
+      "id": "210:1100",
+      "name": "Body Copy",
+      "type": "FRAME",
+      "parentId": "210:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

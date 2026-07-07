@@ -1,0 +1,31 @@
+{
+  "fileId": "file-heuristics",
+  "rootNodeId": "900:1000",
+  "nodes": [
+    {
+      "id": "900:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["900:1210"],
+      "depth": 0
+    },
+    {
+      "id": "900:1210",
+      "name": "Confirm Modal",
+      "type": "FRAME",
+      "parentId": "900:1000",
+      "childIds": ["900:1220"],
+      "depth": 1
+    },
+    {
+      "id": "900:1220",
+      "name": "Confirm",
+      "type": "FRAME",
+      "parentId": "900:1210",
+      "childIds": [],
+      "depth": 2
+    }
+  ],
+  "extractedAt": "2026-07-06T00:00:00.000Z"
+}

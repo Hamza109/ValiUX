@@ -1,0 +1,25 @@
+{
+  "fileId": "file-clean-spacing",
+  "rootNodeId": "100:100",
+  "hierarchyRootNodeId": "100:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "100:110",
+      "name": "Clean Stack",
+      "parentNodeId": "100:100",
+      "x": 0,
+      "y": 0,
+      "width": 200,
+      "height": 120,
+      "autoLayout": {
+        "layoutMode": "VERTICAL",
+        "paddingTop": 16,
+        "paddingRight": 16,
+        "paddingBottom": 16,
+        "paddingLeft": 16,
+        "itemSpacing": 8
+      }
+    }
+  ]
+}

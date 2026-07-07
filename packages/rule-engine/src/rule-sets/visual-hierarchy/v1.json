@@ -1,0 +1,8 @@
+{
+  "version": "visual-hierarchy/v1",
+  "minHeadingBodySizeRatio": 1.25,
+  "minCtaSizeDeltaPx": 8,
+  "groupMinChildCount": 3,
+  "indentTolerancePx": 8,
+  "excludedTypographyRoles": ["caption", "display"]
+}

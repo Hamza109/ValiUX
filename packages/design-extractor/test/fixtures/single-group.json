@@ -1,0 +1,12 @@
+{
+  "id": "4:400",
+  "name": "Standalone Group",
+  "type": "GROUP",
+  "children": [
+    {
+      "id": "4:401",
+      "name": "Decorative Rectangle",
+      "type": "RECTANGLE"
+    }
+  ]
+}

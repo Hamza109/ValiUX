@@ -1,0 +1,38 @@
+{
+  "fileId": "file-clean",
+  "rootNodeId": "10:100",
+  "hierarchyRootNodeId": "10:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "10:110",
+      "name": "Heading",
+      "parentNodeId": "10:100",
+      "fontFamily": "Inter",
+      "fontSize": 32,
+      "fontWeight": 700,
+      "lineHeight": { "value": 40, "unit": "PIXELS" },
+      "characters": "Welcome Back"
+    },
+    {
+      "nodeId": "10:120",
+      "name": "Body Copy",
+      "parentNodeId": "10:100",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "lineHeight": { "value": 24, "unit": "PIXELS" },
+      "characters": "Sign in to continue using the app."
+    },
+    {
+      "nodeId": "10:130",
+      "name": "Caption",
+      "parentNodeId": "10:100",
+      "fontFamily": "Inter",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "lineHeight": { "value": 18, "unit": "PIXELS" },
+      "characters": "Terms apply"
+    }
+  ]
+}

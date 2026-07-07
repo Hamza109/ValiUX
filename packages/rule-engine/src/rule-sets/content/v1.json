@@ -1,0 +1,14 @@
+{
+  "version": "content/v1",
+  "minLabelLength": 2,
+  "maxHeadingLength": 120,
+  "placeholderPatterns": [
+    "lorem ipsum",
+    "^Label$",
+    "^Title$",
+    "^Button$",
+    "text here"
+  ],
+  "abbreviationAllowlist": ["API", "URL", "ID", "OK"],
+  "headingRoles": ["heading", "title"]
+}

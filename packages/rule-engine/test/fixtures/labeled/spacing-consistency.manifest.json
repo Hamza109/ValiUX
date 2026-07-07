@@ -1,0 +1,10 @@
+{
+  "fixture": "sibling-spacing-mismatch.json",
+  "expectedFindings": [
+    {
+      "ruleId": "spacing.consistency.sibling_mismatch",
+      "category": "Spacing",
+      "nodeIds": ["90:110", "90:120"]
+    }
+  ]
+}

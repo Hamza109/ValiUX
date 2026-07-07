@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "navigation/deep-menu-classification.json",
+    "hierarchy": "navigation/deep-menu-hierarchy.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "navigation.hierarchy.too_deep",
+      "category": "Navigation",
+      "nodeIds": ["510:1100"]
+    }
+  ]
+}

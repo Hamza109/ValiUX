@@ -1,0 +1,39 @@
+{
+  "interactive": {
+    "fileId": "file-consistency",
+    "rootNodeId": "800:1000",
+    "hierarchyRootNodeId": "800:1000",
+    "classifiedComponents": [],
+    "formGroupings": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-consistency",
+    "rootNodeId": "800:1000",
+    "hierarchyRootNodeId": "800:1000",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-consistency",
+    "rootNodeId": "800:1000",
+    "hierarchyRootNodeId": "800:1000",
+    "classifiedComponents": [
+      {
+        "nodeId": "800:1410",
+        "componentType": "badge",
+        "name": "Badge A",
+        "parentNodeId": "800:1000",
+        "classificationMethod": "instance_match"
+      },
+      {
+        "nodeId": "800:1420",
+        "componentType": "badge",
+        "name": "Badge B",
+        "parentNodeId": "800:1000",
+        "classificationMethod": "instance_match"
+      }
+    ],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

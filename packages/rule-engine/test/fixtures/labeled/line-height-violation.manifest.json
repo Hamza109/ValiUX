@@ -1,0 +1,10 @@
+{
+  "fixture": "tight-line-height.json",
+  "expectedFindings": [
+    {
+      "ruleId": "typography.line_height.below_minimum",
+      "category": "Typography",
+      "nodeIds": ["50:110"]
+    }
+  ]
+}

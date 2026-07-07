@@ -1,0 +1,26 @@
+{
+  "fileId": "file-flat",
+  "rootNodeId": "20:100",
+  "hierarchyRootNodeId": "20:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "20:110",
+      "name": "Heading",
+      "parentNodeId": "20:100",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": 600,
+      "characters": "Page Title"
+    },
+    {
+      "nodeId": "20:120",
+      "name": "Body Copy",
+      "parentNodeId": "20:100",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "characters": "This is body text at the same size as the heading."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "40:400",
+  "name": "Color Frame",
+  "type": "FRAME",
+  "backgroundColor": {
+    "r": 0.95,
+    "g": 0.95,
+    "b": 0.97,
+    "a": 1
+  },
+  "children": [
+    {
+      "id": "40:410",
+      "name": "Card",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "color": {
+            "r": 0.2,
+            "g": 0.4,
+            "b": 0.8,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "color": {
+            "r": 0.1,
+            "g": 0.1,
+            "b": 0.1,
+            "a": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "40:420",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "Hello",
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 16,
+        "fontWeight": 400
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ]
+    }
+  ]
+}

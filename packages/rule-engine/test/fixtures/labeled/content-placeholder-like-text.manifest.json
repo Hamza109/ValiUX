@@ -1,0 +1,12 @@
+{
+  "fixtures": {
+    "typography": "content/placeholder-lorem-text-typography.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "content.clarity.placeholder_like_text",
+      "category": "Content",
+      "nodeIds": ["700:1510"]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "fileId": "file-btn",
+  "rootNodeId": "304:100",
+  "hierarchyRootNodeId": "304:100",
+  "bindings": [],
+  "instances": [
+    {
+      "instanceNodeId": "304:110",
+      "name": "Action",
+      "componentId": "400:2000",
+      "parentNodeId": "304:100",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "400:2000",
+      "name": "Button / Action",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "extractedAt": "2026-07-06T00:00:00.000Z"
+}

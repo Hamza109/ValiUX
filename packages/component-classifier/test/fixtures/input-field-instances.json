@@ -1,0 +1,60 @@
+{
+  "description": "TextField and Input component instances",
+  "rootNodeId": "102:1000",
+  "instances": [
+    {
+      "instanceNodeId": "102:1100",
+      "name": "Email Field",
+      "componentId": "102:3000",
+      "parentNodeId": "102:1000",
+      "overrides": []
+    },
+    {
+      "instanceNodeId": "102:1200",
+      "name": "Password Input",
+      "componentId": "102:3100",
+      "parentNodeId": "102:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "102:3000",
+      "name": "TextField / Email",
+      "nodeType": "COMPONENT",
+      "key": "textfield-email"
+    },
+    {
+      "componentNodeId": "102:3100",
+      "name": "Input / Password",
+      "nodeType": "COMPONENT",
+      "key": "input-password"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "102:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["102:1100", "102:1200"],
+      "depth": 0
+    },
+    {
+      "id": "102:1100",
+      "name": "Email Field",
+      "type": "FRAME",
+      "parentId": "102:1000",
+      "childIds": [],
+      "depth": 1
+    },
+    {
+      "id": "102:1200",
+      "name": "Password Input",
+      "type": "FRAME",
+      "parentId": "102:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

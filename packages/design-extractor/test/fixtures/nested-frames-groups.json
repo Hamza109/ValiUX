@@ -1,0 +1,55 @@
+{
+  "id": "1:100",
+  "name": "Screen Frame",
+  "type": "FRAME",
+  "children": [
+    {
+      "id": "1:110",
+      "name": "Header Group",
+      "type": "GROUP",
+      "children": [
+        {
+          "id": "1:111",
+          "name": "Title Text",
+          "type": "TEXT"
+        },
+        {
+          "id": "1:112",
+          "name": "Logo Frame",
+          "type": "FRAME",
+          "children": [
+            {
+              "id": "1:113",
+              "name": "Logo Image",
+              "type": "RECTANGLE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1:120",
+      "name": "Content Group",
+      "type": "GROUP",
+      "children": [
+        {
+          "id": "1:121",
+          "name": "Card Frame",
+          "type": "FRAME",
+          "children": [
+            {
+              "id": "1:122",
+              "name": "Card Body",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "id": "1:123",
+          "name": "Action Frame",
+          "type": "FRAME"
+        }
+      ]
+    }
+  ]
+}

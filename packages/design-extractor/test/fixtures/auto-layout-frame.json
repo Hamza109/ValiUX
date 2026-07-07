@@ -1,0 +1,60 @@
+{
+  "id": "80:800",
+  "name": "Auto Layout Screen",
+  "type": "FRAME",
+  "absoluteBoundingBox": { "x": 0, "y": 0, "width": 375, "height": 812 },
+  "layoutMode": "VERTICAL",
+  "primaryAxisAlignItems": "MIN",
+  "counterAxisAlignItems": "CENTER",
+  "paddingTop": 24,
+  "paddingRight": 16,
+  "paddingBottom": 24,
+  "paddingLeft": 16,
+  "itemSpacing": 12,
+  "counterAxisSpacing": 8,
+  "layoutWrap": "NO_WRAP",
+  "children": [
+    {
+      "id": "80:810",
+      "name": "Header Row",
+      "type": "FRAME",
+      "absoluteBoundingBox": { "x": 16, "y": 24, "width": 343, "height": 48 },
+      "layoutMode": "HORIZONTAL",
+      "primaryAxisAlignItems": "SPACE_BETWEEN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 8,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "children": [
+        {
+          "id": "80:811",
+          "name": "Title",
+          "type": "TEXT",
+          "absoluteBoundingBox": { "x": 16, "y": 32, "width": 200, "height": 32 },
+          "layoutGrow": 1,
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "80:812",
+          "name": "Action Button",
+          "type": "FRAME",
+          "absoluteBoundingBox": { "x": 280, "y": 28, "width": 79, "height": 40 },
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "FIXED"
+        }
+      ]
+    },
+    {
+      "id": "80:820",
+      "name": "Content Card",
+      "type": "FRAME",
+      "absoluteBoundingBox": { "x": 16, "y": 84, "width": 343, "height": 120 },
+      "layoutMode": "NONE",
+      "constraints": { "horizontal": "LEFT_RIGHT", "vertical": "TOP" }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "description": "Nested form containers — nearest ancestor wins",
+  "rootNodeId": "107:1000",
+  "instances": [
+    {
+      "instanceNodeId": "107:1210",
+      "name": "First Name",
+      "componentId": "107:3000",
+      "parentNodeId": "107:1200",
+      "overrides": []
+    },
+    {
+      "instanceNodeId": "107:1220",
+      "name": "Last Name",
+      "componentId": "107:3100",
+      "parentNodeId": "107:1200",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "107:3000",
+      "name": "TextField",
+      "nodeType": "COMPONENT"
+    },
+    {
+      "componentNodeId": "107:3100",
+      "name": "TextField",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "107:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["107:1100"],
+      "depth": 0
+    },
+    {
+      "id": "107:1100",
+      "name": "Outer Form",
+      "type": "FRAME",
+      "parentId": "107:1000",
+      "childIds": ["107:1200"],
+      "depth": 1
+    },
+    {
+      "id": "107:1200",
+      "name": "Inner Section",
+      "type": "GROUP",
+      "parentId": "107:1100",
+      "childIds": ["107:1210", "107:1220"],
+      "depth": 2
+    },
+    {
+      "id": "107:1210",
+      "name": "First Name",
+      "type": "FRAME",
+      "parentId": "107:1200",
+      "childIds": [],
+      "depth": 3
+    },
+    {
+      "id": "107:1220",
+      "name": "Last Name",
+      "type": "FRAME",
+      "parentId": "107:1200",
+      "childIds": [],
+      "depth": 3
+    }
+  ]
+}

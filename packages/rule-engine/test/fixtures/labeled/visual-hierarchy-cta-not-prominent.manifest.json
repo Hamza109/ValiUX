@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "visual-hierarchy/cta-not-prominent-classification.json",
+    "layout": "visual-hierarchy/cta-not-prominent-layout.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "visual_hierarchy.emphasis.cta_not_prominent",
+      "category": "Visual Hierarchy",
+      "nodeIds": ["610:1110"]
+    }
+  ]
+}

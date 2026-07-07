@@ -1,0 +1,25 @@
+{
+  "fileId": "file-padding",
+  "rootNodeId": "80:100",
+  "hierarchyRootNodeId": "80:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "80:110",
+      "name": "Card",
+      "parentNodeId": "80:100",
+      "x": 0,
+      "y": 0,
+      "width": 160,
+      "height": 80,
+      "autoLayout": {
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 7,
+        "paddingRight": 8,
+        "paddingBottom": 8,
+        "paddingLeft": 8,
+        "itemSpacing": 8
+      }
+    }
+  ]
+}

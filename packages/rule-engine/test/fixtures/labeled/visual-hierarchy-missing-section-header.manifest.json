@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "typography": "visual-hierarchy/missing-section-header-typography.json",
+    "hierarchy": "visual-hierarchy/missing-section-header-hierarchy.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "visual_hierarchy.grouping.missing_section_header",
+      "category": "Visual Hierarchy",
+      "nodeIds": ["630:1100"]
+    }
+  ]
+}

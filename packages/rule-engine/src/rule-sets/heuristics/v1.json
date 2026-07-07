@@ -1,0 +1,10 @@
+{
+  "version": "heuristics/v1",
+  "destructiveLabelPatterns": ["delete", "remove", "discard", "destroy"],
+  "warningColorRoles": ["error", "warning", "destructive"],
+  "maxPrimaryCtasPerSection": 2,
+  "minIconOnlyClusterSize": 3,
+  "maxEmphasisElementsPerContainer": 5,
+  "emptyStatePatterns": ["no items", "no results", "nothing here", "empty"],
+  "cancelLabelPatterns": ["cancel", "back", "close", "dismiss"]
+}

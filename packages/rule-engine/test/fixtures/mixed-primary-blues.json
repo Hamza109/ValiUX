@@ -1,0 +1,25 @@
+{
+  "fileId": "file-mixed",
+  "rootNodeId": "10:100",
+  "hierarchyRootNodeId": "10:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "10:110",
+      "name": "Primary Button",
+      "parentNodeId": "10:100",
+      "usage": "fill",
+      "paintType": "SOLID",
+      "color": { "hex": "#0066CC", "rgba": { "r": 0, "g": 102, "b": 204, "a": 1 }, "opacity": 1 }
+    },
+    {
+      "nodeId": "10:120",
+      "name": "Secondary Button",
+      "parentNodeId": "10:100",
+      "usage": "fill",
+      "paintType": "SOLID",
+      "color": { "hex": "#0052A3", "rgba": { "r": 0, "g": 82, "b": 163, "a": 1 }, "opacity": 1 }
+    }
+  ],
+  "contrastPairs": []
+}

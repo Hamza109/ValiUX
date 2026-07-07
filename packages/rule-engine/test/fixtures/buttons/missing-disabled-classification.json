@@ -1,0 +1,33 @@
+{
+  "interactive": {
+    "fileId": "file-btn",
+    "rootNodeId": "303:100",
+    "hierarchyRootNodeId": "303:100",
+    "classifiedComponents": [
+      {
+        "nodeId": "303:110",
+        "componentType": "button",
+        "name": "Submit",
+        "parentNodeId": "303:100",
+        "classificationMethod": "instance_match",
+        "componentId": "400:1000"
+      }
+    ],
+    "formGroupings": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-btn",
+    "rootNodeId": "303:100",
+    "hierarchyRootNodeId": "303:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-btn",
+    "rootNodeId": "303:100",
+    "hierarchyRootNodeId": "303:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

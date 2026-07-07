@@ -1,0 +1,24 @@
+{
+  "description": "Node name matches both button and input patterns — should skip heuristic",
+  "rootNodeId": "103:1000",
+  "instances": [],
+  "definitions": [],
+  "hierarchyNodes": [
+    {
+      "id": "103:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["103:1100"],
+      "depth": 0
+    },
+    {
+      "id": "103:1100",
+      "name": "Submit Input Button",
+      "type": "FRAME",
+      "parentId": "103:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

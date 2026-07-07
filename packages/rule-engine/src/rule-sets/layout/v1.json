@@ -1,0 +1,7 @@
+{
+  "version": "layout/v1",
+  "alignmentTolerancePx": 1,
+  "gridStepPx": 8,
+  "minWhitespaceGapPx": 0,
+  "maxWhitespaceGapPx": 200
+}

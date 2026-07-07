@@ -1,0 +1,39 @@
+{
+  "fileId": "file-nav",
+  "rootNodeId": "500:1000",
+  "nodes": [
+    {
+      "id": "500:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["500:1100"],
+      "depth": 0
+    },
+    {
+      "id": "500:1100",
+      "name": "Primary Tabs",
+      "type": "FRAME",
+      "parentId": "500:1000",
+      "childIds": ["500:1110", "500:1120"],
+      "depth": 1
+    },
+    {
+      "id": "500:1110",
+      "name": "Tab Active",
+      "type": "FRAME",
+      "parentId": "500:1100",
+      "childIds": [],
+      "depth": 2
+    },
+    {
+      "id": "500:1120",
+      "name": "Tab Selected",
+      "type": "FRAME",
+      "parentId": "500:1100",
+      "childIds": [],
+      "depth": 2
+    }
+  ],
+  "extractedAt": "2026-07-06T00:00:00.000Z"
+}

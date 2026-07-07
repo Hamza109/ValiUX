@@ -1,0 +1,26 @@
+{
+  "fileId": "file-inconsistent",
+  "rootNodeId": "30:100",
+  "hierarchyRootNodeId": "30:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "30:110",
+      "name": "Label One",
+      "parentNodeId": "30:100",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "characters": "Email"
+    },
+    {
+      "nodeId": "30:120",
+      "name": "Label Two",
+      "parentNodeId": "30:100",
+      "fontFamily": "Roboto",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "characters": "Password"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "10:100",
+  "name": "Typography Frame",
+  "type": "FRAME",
+  "children": [
+    {
+      "id": "10:110",
+      "name": "Heading",
+      "type": "TEXT",
+      "characters": "Welcome Back",
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 32,
+        "fontWeight": 700,
+        "lineHeightPx": 40,
+        "letterSpacing": -0.5,
+        "textAlignHorizontal": "LEFT",
+        "textAlignVertical": "TOP",
+        "textDecoration": "NONE",
+        "textCase": "ORIGINAL"
+      }
+    },
+    {
+      "id": "10:120",
+      "name": "Subheading",
+      "type": "TEXT",
+      "characters": "Sign in to continue",
+      "style": {
+        "fontFamily": "Roboto",
+        "fontSize": 18,
+        "fontWeight": 500,
+        "lineHeightPercentFontSize": 150,
+        "letterSpacing": 0,
+        "textAlignHorizontal": "CENTER",
+        "textAlignVertical": "CENTER",
+        "textDecoration": "UNDERLINE",
+        "textCase": "UPPER"
+      }
+    },
+    {
+      "id": "10:130",
+      "name": "Body Group",
+      "type": "GROUP",
+      "children": [
+        {
+          "id": "10:131",
+          "name": "Body Copy",
+          "type": "TEXT",
+          "characters": "Lorem ipsum dolor sit amet.",
+          "style": {
+            "fontFamily": "Inter",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "lineHeightPx": 20,
+            "textAlignHorizontal": "LEFT",
+            "textAlignVertical": "TOP"
+          }
+        }
+      ]
+    },
+    {
+      "id": "10:140",
+      "name": "Accent",
+      "type": "TEXT",
+      "characters": "Learn more",
+      "style": {
+        "fontFamily": "Georgia",
+        "fontSize": 12,
+        "fontWeight": 600,
+        "lineHeightPercentFontSize": 120
+      }
+    }
+  ]
+}

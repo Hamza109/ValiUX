@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "heuristics/empty-table-classification.json",
+    "hierarchy": "heuristics/empty-table-hierarchy.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "heuristics.system_status.empty_state_missing",
+      "category": "UX Heuristics",
+      "nodeIds": ["900:1510"]
+    }
+  ]
+}

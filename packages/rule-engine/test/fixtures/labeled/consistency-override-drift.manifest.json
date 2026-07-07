@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "consistency/token-mismatch-classification.json",
+    "variablesComponents": "consistency/override-drift-variables.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "consistency.component.override_drift",
+      "category": "Consistency",
+      "nodeIds": ["800:1220"]
+    }
+  ]
+}

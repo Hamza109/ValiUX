@@ -1,0 +1,32 @@
+{
+  "interactive": {
+    "fileId": "file-heuristics",
+    "rootNodeId": "900:1000",
+    "hierarchyRootNodeId": "900:1000",
+    "classifiedComponents": [
+      {
+        "nodeId": "900:1110",
+        "componentType": "button",
+        "name": "Delete Account",
+        "parentNodeId": "900:1100",
+        "classificationMethod": "heuristic"
+      }
+    ],
+    "formGroupings": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-heuristics",
+    "rootNodeId": "900:1000",
+    "hierarchyRootNodeId": "900:1000",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-heuristics",
+    "rootNodeId": "900:1000",
+    "hierarchyRootNodeId": "900:1000",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

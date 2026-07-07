@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "heuristics/modal-no-exit-classification.json",
+    "hierarchy": "heuristics/modal-no-exit-hierarchy.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "heuristics.user_control.exit_affordance_missing",
+      "category": "UX Heuristics",
+      "nodeIds": ["900:1210"]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "description": "Dialog component instance",
+  "rootNodeId": "205:1000",
+  "instances": [
+    {
+      "instanceNodeId": "205:1100",
+      "name": "Confirm Dialog",
+      "componentId": "205:3000",
+      "parentNodeId": "205:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "205:3000",
+      "name": "Dialog / Confirmation",
+      "nodeType": "COMPONENT",
+      "key": "dialog-confirmation"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "205:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["205:1100"],
+      "depth": 0
+    },
+    {
+      "id": "205:1100",
+      "name": "Confirm Dialog",
+      "type": "FRAME",
+      "parentId": "205:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

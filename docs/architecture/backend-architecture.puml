@@ -1,0 +1,153 @@
+@startuml backend-architecture
+title AI UX Validator Platform - Phase 1 Backend Architecture
+skinparam backgroundColor #FEFEFE
+skinparam packageStyle rectangle
+
+package "Presentation Layer" {
+  [HTTP Controllers\nREST endpoints] as Controllers
+  [Request Validators\n(GR-020)] as Validators
+  [Auth Middleware\n(GR-030, GR-031)] as AuthMW
+  [Error Handler\n(GR-022)] as ErrorHandler
+  [Response Mapper\n(GR-021)] as ResponseMapper
+}
+
+package "Application Layer (Use Cases)" {
+  [AuthenticateUser] as UC_Auth
+  [CreateValidationJob] as UC_CreateJob
+  [GetValidationStatus] as UC_JobStatus
+  [GetReport] as UC_GetReport
+  [ExportReport] as UC_Export
+  [ManageFigmaConnection] as UC_FigmaConn
+}
+
+package "Domain Layer" {
+  package "Figma Integration" {
+    [FigmaUrlParser\nfileId, nodeId\n(BRD §7.2)] as UrlParser
+    [FigmaApiClient\n(BRD §7.2)] as FigmaClient
+    [FigmaConnector\nAdapter interface\n(BRD §12)] as FigmaConnector
+  }
+
+  package "Design Processing" {
+    [DesignExtractor\n(BRD §7.3)] as DesignExtractor
+    [DesignNormalizer] as DesignNormalizer
+    [ComponentClassifier\n(BRD §7.4)] as ComponentClassifier
+  }
+
+  package "Validation" {
+    [RuleEngineOrchestrator\n(BRD §7.5)] as RuleOrchestrator
+    [TypographyValidator] as ValTypo
+    [LayoutValidator] as ValLayout
+    [ColorValidator] as ValColor
+    [ButtonValidator] as ValButton
+    [FormValidator] as ValForm
+    [NavigationValidator] as ValNav
+    [AccessibilityValidator] as ValA11y
+    [SpacingValidator] as ValSpacing
+    [ConsistencyValidator] as ValConsistency
+    [ContentValidator] as ValContent
+    [HeuristicValidator] as ValHeuristic
+  }
+
+  package "AI Review" {
+    [AiReviewOrchestrator\n(BRD §7.6)] as AiOrchestrator
+    [PromptBuilder\nGrounded context\n(BRD §10, §12)] as PromptBuilder
+    [FindingPrioritizer\n(BRD §7.8, §10)] as Prioritizer
+  }
+
+  package "Scoring & Reporting" {
+    [ScoreCalculator\n6 scores 0-100\n(BRD §7.7)] as ScoreCalc
+    [IssueAggregator\n(BRD §7.8)] as IssueAgg
+    [ReportBuilder\n(BRD §7.9)] as ReportBuilder
+    [PdfGenerator] as PdfGen
+  }
+
+  package "Domain Models" {
+    [ValidationJob]
+    [ExtractedDesign]
+    [ClassifiedComponent]
+    [Finding]
+    [ScoreSet]
+    [Report]
+    [User]
+  }
+}
+
+package "Infrastructure Layer" {
+  [JobQueueWorker\nRetry, recovery\n(BRD §8)] as Worker
+  [UserRepository]
+  [ValidationJobRepository]
+  [ReportRepository]
+  [FigmaTokenVault\n(GR-032, GR-033)] as TokenVault
+  [DesignCacheStore\nTTL, consent-gated] as DesignCache
+  [AiProviderClient\n(PROPOSED)] as AiClient
+  [Logger\n(GR-033)] as Logger
+  [MetricsCollector\n(GR-080)] as Metrics
+}
+
+Controllers --> Validators
+Controllers --> AuthMW
+Controllers --> ErrorHandler
+Controllers --> ResponseMapper
+
+Controllers --> UC_Auth
+Controllers --> UC_CreateJob
+Controllers --> UC_JobStatus
+Controllers --> UC_GetReport
+Controllers --> UC_Export
+Controllers --> UC_FigmaConn
+
+UC_CreateJob --> UrlParser
+UC_CreateJob --> Worker
+UC_FigmaConn --> TokenVault
+UC_FigmaConn --> FigmaConnector
+
+Worker --> FigmaConnector
+Worker --> DesignExtractor
+Worker --> ComponentClassifier
+Worker --> RuleOrchestrator
+Worker --> AiOrchestrator
+Worker --> ScoreCalc
+Worker --> ReportBuilder
+
+FigmaConnector --> FigmaClient
+FigmaConnector --> UrlParser
+DesignExtractor --> DesignNormalizer
+ComponentClassifier --> DesignNormalizer
+
+RuleOrchestrator --> ValTypo
+RuleOrchestrator --> ValLayout
+RuleOrchestrator --> ValColor
+RuleOrchestrator --> ValButton
+RuleOrchestrator --> ValForm
+RuleOrchestrator --> ValNav
+RuleOrchestrator --> ValA11y
+RuleOrchestrator --> ValSpacing
+RuleOrchestrator --> ValConsistency
+RuleOrchestrator --> ValContent
+RuleOrchestrator --> ValHeuristic
+
+AiOrchestrator --> PromptBuilder
+AiOrchestrator --> AiClient
+AiOrchestrator --> Prioritizer
+
+ScoreCalc --> IssueAgg
+ReportBuilder --> IssueAgg
+ReportBuilder --> ScoreCalc
+UC_Export --> PdfGen
+UC_Export --> ReportBuilder
+
+UC_Auth --> UserRepository
+Worker --> ValidationJobRepository
+ReportBuilder --> ReportRepository
+DesignExtractor --> DesignCache
+
+FigmaClient --> Logger
+AiClient --> Logger
+Worker --> Metrics
+
+note bottom of RuleOrchestrator
+  Modular validators per BRD §8 Maintainability
+  Configurable rule sets (versioned per BRD §12)
+end note
+
+@enduml

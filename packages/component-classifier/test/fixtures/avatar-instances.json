@@ -1,0 +1,38 @@
+{
+  "rootNodeId": "305:1000",
+  "instances": [
+    {
+      "instanceNodeId": "305:1100",
+      "name": "User Avatar",
+      "componentId": "305:3000",
+      "parentNodeId": "305:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "305:3000",
+      "name": "Avatar / Profile",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "305:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["305:1100"],
+      "depth": 0
+    },
+    {
+      "id": "305:1100",
+      "name": "User Avatar",
+      "type": "FRAME",
+      "parentId": "305:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "mediaEntries": []
+}

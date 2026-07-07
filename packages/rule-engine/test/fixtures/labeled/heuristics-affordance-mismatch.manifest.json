@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "heuristics/affordance-mismatch-classification.json",
+    "colors": "heuristics/affordance-mismatch-colors.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "heuristics.consistency.affordance_mismatch",
+      "category": "UX Heuristics",
+      "nodeIds": ["900:1620"]
+    }
+  ]
+}

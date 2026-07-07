@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "heuristics/visual-noise-classification.json",
+    "typography": "heuristics/visual-noise-typography.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "heuristics.aesthetic.visual_noise",
+      "category": "UX Heuristics",
+      "nodeIds": ["900:1710"]
+    }
+  ]
+}

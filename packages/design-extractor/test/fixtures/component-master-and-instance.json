@@ -1,0 +1,63 @@
+{
+  "id": "220:2200",
+  "name": "Components Frame",
+  "type": "FRAME",
+  "absoluteBoundingBox": { "x": 0, "y": 0, "width": 375, "height": 400 },
+  "children": [
+    {
+      "id": "220:2300",
+      "name": "Button",
+      "type": "COMPONENT",
+      "key": "a1b2c3d4e5f6",
+      "description": "Primary action button",
+      "absoluteBoundingBox": { "x": 16, "y": 16, "width": 120, "height": 44 },
+      "children": [
+        {
+          "id": "220:2301",
+          "name": "Label",
+          "type": "TEXT",
+          "characters": "Button",
+          "absoluteBoundingBox": { "x": 40, "y": 12, "width": 40, "height": 20 },
+          "style": { "fontFamily": "Inter", "fontSize": 14, "fontWeight": 600 }
+        }
+      ]
+    },
+    {
+      "id": "220:2400",
+      "name": "Button Set",
+      "type": "COMPONENT_SET",
+      "key": "setkey789abc",
+      "description": "Button variants",
+      "absoluteBoundingBox": { "x": 16, "y": 80, "width": 260, "height": 100 },
+      "children": [
+        {
+          "id": "220:2401",
+          "name": "State=Default",
+          "type": "COMPONENT",
+          "key": "variant-default",
+          "absoluteBoundingBox": { "x": 16, "y": 80, "width": 120, "height": 44 }
+        },
+        {
+          "id": "220:2402",
+          "name": "State=Hover",
+          "type": "COMPONENT",
+          "key": "variant-hover",
+          "absoluteBoundingBox": { "x": 156, "y": 80, "width": 120, "height": 44 }
+        }
+      ]
+    },
+    {
+      "id": "220:2500",
+      "name": "Button Instance",
+      "type": "INSTANCE",
+      "componentId": "220:2300",
+      "absoluteBoundingBox": { "x": 16, "y": 220, "width": 120, "height": 44 },
+      "componentProperties": {
+        "Label#220:1": {
+          "type": "TEXT",
+          "value": "Click me"
+        }
+      }
+    }
+  ]
+}

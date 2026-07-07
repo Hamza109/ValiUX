@@ -1,0 +1,39 @@
+{
+  "fileId": "file-vh",
+  "rootNodeId": "600:1000",
+  "nodes": [
+    {
+      "id": "600:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["600:1100"],
+      "depth": 0
+    },
+    {
+      "id": "600:1100",
+      "name": "Hero Section",
+      "type": "FRAME",
+      "parentId": "600:1000",
+      "childIds": ["600:1110", "600:1120"],
+      "depth": 1
+    },
+    {
+      "id": "600:1110",
+      "name": "Page Heading",
+      "type": "TEXT",
+      "parentId": "600:1100",
+      "childIds": [],
+      "depth": 2
+    },
+    {
+      "id": "600:1120",
+      "name": "Body Copy",
+      "type": "TEXT",
+      "parentId": "600:1100",
+      "childIds": [],
+      "depth": 2
+    }
+  ],
+  "extractedAt": "2026-07-06T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "typography": "visual-hierarchy/equal-weight-siblings-typography.json",
+    "hierarchy": "visual-hierarchy/equal-weight-siblings-hierarchy.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "visual_hierarchy.emphasis.equal_weight_conflict",
+      "category": "Visual Hierarchy",
+      "nodeIds": ["620:1110"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "layout": "small-touch-target-layout.json",
+    "classification": "small-touch-target-classification.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "accessibility.touch_target.below_minimum",
+      "category": "Accessibility",
+      "nodeIds": ["70:110", "70:120"]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "fileId": "file-overlap",
+  "rootNodeId": "30:100",
+  "hierarchyRootNodeId": "30:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "30:110",
+      "name": "Card A",
+      "parentNodeId": "30:100",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 100
+    },
+    {
+      "nodeId": "30:120",
+      "name": "Card B",
+      "parentNodeId": "30:100",
+      "x": 50,
+      "y": 50,
+      "width": 100,
+      "height": 100
+    }
+  ]
+}

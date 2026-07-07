@@ -1,0 +1,39 @@
+{
+  "interactive": {
+    "fileId": "file-heuristics",
+    "rootNodeId": "900:1000",
+    "hierarchyRootNodeId": "900:1000",
+    "classifiedComponents": [
+      {
+        "nodeId": "900:1610",
+        "componentType": "button",
+        "name": "Filled Action",
+        "parentNodeId": "900:1600",
+        "classificationMethod": "heuristic"
+      },
+      {
+        "nodeId": "900:1620",
+        "componentType": "button",
+        "name": "Ghost Action",
+        "parentNodeId": "900:1600",
+        "classificationMethod": "heuristic"
+      }
+    ],
+    "formGroupings": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-heuristics",
+    "rootNodeId": "900:1000",
+    "hierarchyRootNodeId": "900:1000",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-heuristics",
+    "rootNodeId": "900:1000",
+    "hierarchyRootNodeId": "900:1000",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

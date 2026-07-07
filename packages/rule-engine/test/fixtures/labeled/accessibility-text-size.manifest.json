@@ -1,0 +1,10 @@
+{
+  "fixture": "small-body-text.json",
+  "expectedFindings": [
+    {
+      "ruleId": "accessibility.text_size.below_minimum",
+      "category": "Accessibility",
+      "nodeIds": ["80:110"]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+export const interactionClarityPrompt = `Evaluate interaction clarity: whether controls communicate their purpose and expected outcome. Consider button affordances, form fields, and navigation items.`;

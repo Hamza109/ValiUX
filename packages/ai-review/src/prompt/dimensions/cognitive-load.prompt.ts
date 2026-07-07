@@ -1,0 +1,1 @@
+export const cognitiveLoadPrompt = `Evaluate cognitive load: information density, grouping, number of competing actions, and whether users can parse the screen quickly. Reference heuristic or layout-related rule findings when present.`;

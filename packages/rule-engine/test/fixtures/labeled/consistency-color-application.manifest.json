@@ -1,0 +1,14 @@
+{
+  "fixtures": {
+    "classification": "consistency/color-application-classification.json",
+    "variablesComponents": "consistency/token-mismatch-variables.json",
+    "colors": "consistency/color-application-colors.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "consistency.color.application_mismatch",
+      "category": "Consistency",
+      "nodeIds": ["800:1420"]
+    }
+  ]
+}

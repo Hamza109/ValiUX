@@ -1,0 +1,71 @@
+{
+  "fileId": "file-vh",
+  "rootNodeId": "630:1000",
+  "nodes": [
+    {
+      "id": "630:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["630:1100"],
+      "depth": 0
+    },
+    {
+      "id": "630:1100",
+      "name": "Dashboard",
+      "type": "FRAME",
+      "parentId": "630:1000",
+      "childIds": ["630:1110", "630:1120", "630:1130"],
+      "depth": 1
+    },
+    {
+      "id": "630:1110",
+      "name": "Card One",
+      "type": "FRAME",
+      "parentId": "630:1100",
+      "childIds": ["630:1111"],
+      "depth": 2
+    },
+    {
+      "id": "630:1111",
+      "name": "Body Copy",
+      "type": "TEXT",
+      "parentId": "630:1110",
+      "childIds": [],
+      "depth": 3
+    },
+    {
+      "id": "630:1120",
+      "name": "Card Two",
+      "type": "FRAME",
+      "parentId": "630:1100",
+      "childIds": ["630:1121"],
+      "depth": 2
+    },
+    {
+      "id": "630:1121",
+      "name": "Body Copy",
+      "type": "TEXT",
+      "parentId": "630:1120",
+      "childIds": [],
+      "depth": 3
+    },
+    {
+      "id": "630:1130",
+      "name": "Card Three",
+      "type": "FRAME",
+      "parentId": "630:1100",
+      "childIds": ["630:1131"],
+      "depth": 3
+    },
+    {
+      "id": "630:1131",
+      "name": "Body Copy",
+      "type": "TEXT",
+      "parentId": "630:1130",
+      "childIds": [],
+      "depth": 3
+    }
+  ],
+  "extractedAt": "2026-07-06T00:00:00.000Z"
+}

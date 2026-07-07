@@ -1,0 +1,10 @@
+{
+  "version": "color/v1",
+  "wcagAaNormalTextRatio": 4.5,
+  "wcagAaLargeTextRatio": 3.0,
+  "primaryPalette": ["#0066CC", "#0052A3"],
+  "secondaryPalette": ["#6B7280", "#9CA3AF"],
+  "consistencyHexTolerance": 0,
+  "maxPrimaryUsagePercent": 60,
+  "minPrimaryUsagePercent": 5
+}

@@ -1,0 +1,32 @@
+{
+  "description": "Typography and layout only — no interactive patterns",
+  "rootNodeId": "106:1000",
+  "instances": [],
+  "definitions": [],
+  "hierarchyNodes": [
+    {
+      "id": "106:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["106:1100", "106:1200"],
+      "depth": 0
+    },
+    {
+      "id": "106:1100",
+      "name": "Heading",
+      "type": "FRAME",
+      "parentId": "106:1000",
+      "childIds": [],
+      "depth": 1
+    },
+    {
+      "id": "106:1200",
+      "name": "Content Area",
+      "type": "GROUP",
+      "parentId": "106:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

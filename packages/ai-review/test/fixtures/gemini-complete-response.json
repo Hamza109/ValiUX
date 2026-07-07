@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "dimension": "visual_hierarchy",
+      "severity": "medium",
+      "title": "Heading emphasis could be clearer",
+      "description": "Primary and secondary headings compete for attention in the hero section.",
+      "recommendation": "Increase contrast between heading levels using size and weight.",
+      "reason": "Typography sample shows 24px and 20px headings with similar weight in the same section.",
+      "impact": "Users may miss the primary message when scanning quickly.",
+      "confidence": "medium",
+      "nodeId": "950:1100"
+    }
+  ]
+}

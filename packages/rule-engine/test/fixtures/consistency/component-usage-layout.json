@@ -1,0 +1,28 @@
+{
+  "fileId": "file-consistency",
+  "rootNodeId": "800:1000",
+  "hierarchyRootNodeId": "800:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "800:1610",
+      "name": "Chip A",
+      "parentNodeId": "800:1000",
+      "x": 0,
+      "y": 0,
+      "width": 80,
+      "height": 32,
+      "cornerRadius": 16
+    },
+    {
+      "nodeId": "800:1620",
+      "name": "Chip B",
+      "parentNodeId": "800:1000",
+      "x": 96,
+      "y": 0,
+      "width": 80,
+      "height": 48,
+      "cornerRadius": 16
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "fileId": "file-ai-review-sparse",
+  "rootNodeId": "951:1000",
+  "hierarchyRootNodeId": "951:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "951:1100",
+      "name": "Icon Only",
+      "parentNodeId": "951:1000",
+      "fontFamily": "Inter",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "characters": ""
+    }
+  ]
+}

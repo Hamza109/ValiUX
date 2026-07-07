@@ -1,0 +1,17 @@
+{
+  "fileId": "file-heuristics",
+  "rootNodeId": "900:1000",
+  "hierarchyRootNodeId": "900:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "900:1110",
+      "name": "Delete Account",
+      "parentNodeId": "900:1100",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "characters": "Delete Account"
+    }
+  ]
+}

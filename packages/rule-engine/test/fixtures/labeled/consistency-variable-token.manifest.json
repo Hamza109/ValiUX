@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "consistency/token-mismatch-classification.json",
+    "variablesComponents": "consistency/token-mismatch-variables.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "consistency.variable.token_mismatch",
+      "category": "Consistency",
+      "nodeIds": ["800:1120"]
+    }
+  ]
+}

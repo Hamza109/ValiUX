@@ -1,0 +1,38 @@
+{
+  "rootNodeId": "300:1000",
+  "instances": [
+    {
+      "instanceNodeId": "300:1100",
+      "name": "Product List",
+      "componentId": "300:3000",
+      "parentNodeId": "300:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "300:3000",
+      "name": "List / Vertical",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "300:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["300:1100"],
+      "depth": 0
+    },
+    {
+      "id": "300:1100",
+      "name": "Product List",
+      "type": "FRAME",
+      "parentId": "300:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "mediaEntries": []
+}

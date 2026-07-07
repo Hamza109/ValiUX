@@ -1,0 +1,107 @@
+@startuml deployment-architecture
+title AI UX Validator Platform - Phase 1 Deployment Architecture (PROPOSED)
+skinparam backgroundColor #FEFEFE
+
+cloud "Internet" as Internet
+
+node "CDN / WAF\n(PROPOSED)" as CDN {
+  component "Static Assets\nNext.js build output" as Static
+}
+
+node "Load Balancer\nTLS Termination\n(BRD §8 encrypted)" as LB
+
+package "Kubernetes Cluster (PROPOSED, OQ-03)" {
+  node "Web Pod(s)" as WebPod {
+    component "Next.js App\nux-validator-web" as Web
+  }
+
+  node "API Pod(s)" as APIPod {
+    component "NestJS API\nux-validator-api" as API
+  }
+
+  node "Worker Pod(s)" as WorkerPod {
+    component "Validation Worker\nux-validator-worker" as Worker
+  }
+}
+
+package "Managed Data Services (PROPOSED)" {
+  database "PostgreSQL\nUsers, jobs, reports" as PG
+  database "Redis\nQueue + cache" as Redis
+  storage "Object Storage\nEphemeral design snapshots\n(BRD §8 Security)" as S3
+}
+
+package "External Services" {
+  cloud "Figma REST API\n(BRD §7.2)" as Figma
+  cloud "AI Provider API\n(OQ-02)" as AI
+  cloud "Identity Provider\n(OQ-01)" as IdP
+}
+
+package "Secrets & Config (PROPOSED)" {
+  component "Secret Manager\nFigma tokens, DB creds\n(GR-032)" as Secrets
+  component "Config Maps\nRule set refs" as Config
+}
+
+package "Observability (PROPOSED, GR-080)" {
+  component "Prometheus" as Prom
+  component "Grafana" as Grafana
+  component "Log Aggregator\n(no secrets, GR-033)" as Logs
+  component "Sentry\nError tracking" as Sentry
+}
+
+package "CI/CD (PROPOSED)" {
+  component "GitHub Actions\nBuild, test, deploy\n(GR-070-072)" as GHA
+  component "Container Registry" as Registry
+}
+
+Internet --> CDN : HTTPS
+CDN --> LB : HTTPS
+LB --> Web : Route /
+LB --> API : Route /v1/*
+
+Web --> API : Internal API calls
+API --> PG
+API --> Redis
+API --> S3
+API --> Secrets
+API --> IdP
+API --> Prom
+API --> Logs
+API --> Sentry
+
+Worker --> Redis : Consume jobs
+Worker --> PG
+Worker --> S3
+Worker --> Figma : HTTPS + token
+Worker --> AI : HTTPS
+Worker --> Secrets
+Worker --> Prom
+Worker --> Logs
+Worker --> Sentry
+
+GHA --> Registry : Push images
+Registry --> WebPod : Deploy
+Registry --> APIPod : Deploy
+Registry --> WorkerPod : Deploy
+
+Prom --> Grafana
+Logs --> Grafana
+
+note right of Worker
+  Scales independently for
+  concurrent validations
+  (BRD §8 Scalability)
+  Target: < 30s per frame
+end note
+
+note bottom of S3
+  TTL lifecycle policy
+  No permanent Figma storage
+  without consent (BRD §8)
+end note
+
+note bottom of LB
+  Cloud vendor NOT EVIDENCED (OQ-03)
+  Diagram is logical reference
+end note
+
+@enduml

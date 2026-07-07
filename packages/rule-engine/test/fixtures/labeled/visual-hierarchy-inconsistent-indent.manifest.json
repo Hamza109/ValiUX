@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "hierarchy": "visual-hierarchy/inconsistent-group-indent-hierarchy.json",
+    "layout": "visual-hierarchy/inconsistent-group-indent-layout.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "visual_hierarchy.grouping.inconsistent_indent",
+      "category": "Visual Hierarchy",
+      "nodeIds": ["640:1130"]
+    }
+  ]
+}

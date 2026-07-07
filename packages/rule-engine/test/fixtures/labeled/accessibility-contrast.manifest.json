@@ -1,0 +1,10 @@
+{
+  "fixture": "low-contrast-accessibility.json",
+  "expectedFindings": [
+    {
+      "ruleId": "accessibility.contrast.below_wcag_aa",
+      "category": "Accessibility",
+      "nodeIds": ["30:110"]
+    }
+  ]
+}

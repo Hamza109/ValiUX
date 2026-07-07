@@ -1,0 +1,38 @@
+{
+  "description": "Ambiguous tab vs navbar naming — should resolve via instance match",
+  "rootNodeId": "208:1000",
+  "instances": [
+    {
+      "instanceNodeId": "208:1100",
+      "name": "Header Navigation",
+      "componentId": "208:3000",
+      "parentNodeId": "208:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "208:3000",
+      "name": "Navbar / Header",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "208:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["208:1100"],
+      "depth": 0
+    },
+    {
+      "id": "208:1100",
+      "name": "Header Navigation",
+      "type": "FRAME",
+      "parentId": "208:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

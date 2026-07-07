@@ -1,0 +1,42 @@
+{
+  "fileId": "file-consistency",
+  "rootNodeId": "800:1000",
+  "hierarchyRootNodeId": "800:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "800:1510",
+      "name": "Input A",
+      "parentNodeId": "800:1000",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 44,
+      "autoLayout": {
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 8,
+        "paddingRight": 12,
+        "paddingBottom": 8,
+        "paddingLeft": 12,
+        "itemSpacing": 8
+      }
+    },
+    {
+      "nodeId": "800:1520",
+      "name": "Input B",
+      "parentNodeId": "800:1000",
+      "x": 0,
+      "y": 60,
+      "width": 320,
+      "height": 44,
+      "autoLayout": {
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 16,
+        "paddingRight": 12,
+        "paddingBottom": 8,
+        "paddingLeft": 12,
+        "itemSpacing": 8
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "description": "Dropdown menu component instance",
+  "rootNodeId": "202:1000",
+  "instances": [
+    {
+      "instanceNodeId": "202:1100",
+      "name": "Account Dropdown",
+      "componentId": "202:3000",
+      "parentNodeId": "202:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "202:3000",
+      "name": "Dropdown Menu",
+      "nodeType": "COMPONENT",
+      "key": "dropdown-menu"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "202:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["202:1100"],
+      "depth": 0
+    },
+    {
+      "id": "202:1100",
+      "name": "Account Dropdown",
+      "type": "FRAME",
+      "parentId": "202:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "fileId": "file-form",
+  "rootNodeId": "203:100",
+  "hierarchyRootNodeId": "203:100",
+  "bindings": [],
+  "instances": [
+    {
+      "instanceNodeId": "203:110",
+      "name": "Email",
+      "componentId": "300:1000",
+      "parentNodeId": "203:100",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "300:1000",
+      "name": "Input / Default",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "extractedAt": "2026-07-06T00:00:00.000Z"
+}

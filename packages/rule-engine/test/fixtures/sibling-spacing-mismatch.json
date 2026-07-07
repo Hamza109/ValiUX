@@ -1,0 +1,42 @@
+{
+  "fileId": "file-sibling-spacing",
+  "rootNodeId": "90:100",
+  "hierarchyRootNodeId": "90:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "90:110",
+      "name": "Row A",
+      "parentNodeId": "90:100",
+      "x": 0,
+      "y": 0,
+      "width": 120,
+      "height": 40,
+      "autoLayout": {
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 8,
+        "paddingRight": 8,
+        "paddingBottom": 8,
+        "paddingLeft": 8,
+        "itemSpacing": 8
+      }
+    },
+    {
+      "nodeId": "90:120",
+      "name": "Row B",
+      "parentNodeId": "90:100",
+      "x": 0,
+      "y": 48,
+      "width": 120,
+      "height": 40,
+      "autoLayout": {
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 8,
+        "paddingRight": 8,
+        "paddingBottom": 8,
+        "paddingLeft": 8,
+        "itemSpacing": 16
+      }
+    }
+  ]
+}

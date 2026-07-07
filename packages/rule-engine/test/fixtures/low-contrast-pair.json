@@ -1,0 +1,18 @@
+{
+  "fileId": "file-contrast",
+  "rootNodeId": "30:100",
+  "hierarchyRootNodeId": "30:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [],
+  "contrastPairs": [
+    {
+      "pairId": "pair-1",
+      "textNodeId": "30:110",
+      "foregroundNodeId": "30:110",
+      "backgroundNodeId": "30:100",
+      "foregroundColor": { "hex": "#777777", "rgba": { "r": 119, "g": 119, "b": 119, "a": 1 }, "opacity": 1 },
+      "backgroundColor": { "hex": "#999999", "rgba": { "r": 153, "g": 153, "b": 153, "a": 1 }, "opacity": 1 },
+      "pairType": "text-on-background"
+    }
+  ]
+}

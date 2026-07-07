@@ -1,0 +1,1 @@
+export const contentClarityPrompt = `Evaluate content clarity: label quality, heading usefulness, tone, and whether copy supports task completion. Reference content-related rule findings when present.`;

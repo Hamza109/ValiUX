@@ -1,0 +1,12 @@
+{
+  "id": "3:300",
+  "name": "Broken Node",
+  "type": "FRAME",
+  "children": [
+    {
+      "name": "Missing Id Child",
+      "type": "GROUP",
+      "children": []
+    }
+  ]
+}

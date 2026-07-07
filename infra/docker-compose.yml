@@ -1,0 +1,41 @@
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: ux-validator-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - ux_validator_redis_data:/data
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: ux-validator-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ux_validator
+      POSTGRES_PASSWORD: ux_validator
+      POSTGRES_DB: ux_validator
+    ports:
+      - "5433:5432"
+    volumes:
+      - ux_validator_pg_data:/var/lib/postgresql/data
+
+  minio:
+    image: minio/minio:latest
+    container_name: ux-validator-minio
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: minio
+      MINIO_ROOT_PASSWORD: minio123
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - ux_validator_minio_data:/data
+
+volumes:
+  ux_validator_pg_data:
+  ux_validator_redis_data:
+  ux_validator_minio_data:

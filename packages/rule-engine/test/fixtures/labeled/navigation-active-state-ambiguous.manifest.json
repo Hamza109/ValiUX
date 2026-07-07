@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "navigation/tab-nav-classification.json",
+    "hierarchy": "navigation/ambiguous-nav-active-state-hierarchy.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "navigation.active_state.ambiguous",
+      "category": "Navigation",
+      "nodeIds": ["500:1100"]
+    }
+  ]
+}

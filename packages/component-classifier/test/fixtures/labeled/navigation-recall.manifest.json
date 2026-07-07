@@ -1,0 +1,103 @@
+{
+  "fixtures": [
+    {
+      "file": "nav-bar-instances.json",
+      "nav_bar": ["200:1100"],
+      "menu": [],
+      "card": [],
+      "dialog": [],
+      "modal": [],
+      "tab": []
+    },
+    {
+      "file": "heuristic-named-navbar.json",
+      "nav_bar": ["201:1100"],
+      "menu": [],
+      "card": [],
+      "dialog": [],
+      "modal": [],
+      "tab": []
+    },
+    {
+      "file": "menu-dropdown-instances.json",
+      "nav_bar": [],
+      "menu": ["202:1100"],
+      "card": [],
+      "dialog": [],
+      "modal": [],
+      "tab": []
+    },
+    {
+      "file": "inline-menu-links.json",
+      "nav_bar": [],
+      "menu": ["203:1100"],
+      "card": [],
+      "dialog": [],
+      "modal": [],
+      "tab": []
+    },
+    {
+      "file": "card-instances.json",
+      "nav_bar": [],
+      "menu": [],
+      "card": ["204:1100"],
+      "dialog": [],
+      "modal": [],
+      "tab": []
+    },
+    {
+      "file": "dialog-instances.json",
+      "nav_bar": [],
+      "menu": [],
+      "card": [],
+      "dialog": ["205:1100"],
+      "modal": [],
+      "tab": []
+    },
+    {
+      "file": "modal-overlay-instances.json",
+      "nav_bar": [],
+      "menu": [],
+      "card": [],
+      "dialog": [],
+      "modal": ["206:1100"],
+      "tab": []
+    },
+    {
+      "file": "tab-group-instances.json",
+      "nav_bar": [],
+      "menu": [],
+      "card": [],
+      "dialog": [],
+      "modal": [],
+      "tab": ["207:1100"]
+    },
+    {
+      "file": "tab-vs-navbar-conflict.json",
+      "nav_bar": ["208:1100"],
+      "menu": [],
+      "card": [],
+      "dialog": [],
+      "modal": [],
+      "tab": []
+    },
+    {
+      "file": "dialog-vs-modal-conflict.json",
+      "nav_bar": [],
+      "menu": [],
+      "card": [],
+      "dialog": [],
+      "modal": ["209:1100"],
+      "tab": []
+    },
+    {
+      "file": "no-navigation-patterns.json",
+      "nav_bar": [],
+      "menu": [],
+      "card": [],
+      "dialog": [],
+      "modal": [],
+      "tab": []
+    }
+  ]
+}

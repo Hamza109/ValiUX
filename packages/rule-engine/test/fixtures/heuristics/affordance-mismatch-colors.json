@@ -1,0 +1,17 @@
+{
+  "fileId": "file-heuristics",
+  "rootNodeId": "900:1000",
+  "hierarchyRootNodeId": "900:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "900:1610",
+      "name": "Filled Action",
+      "parentNodeId": "900:1600",
+      "usage": "fill",
+      "paintType": "SOLID",
+      "color": { "hex": "#111111", "rgba": { "r": 0.07, "g": 0.07, "b": 0.07, "a": 1 }, "opacity": 1 }
+    }
+  ],
+  "contrastPairs": []
+}

@@ -1,0 +1,13 @@
+{
+  "version": "scoring/v1",
+  "severityDeductions": {
+    "critical": 25,
+    "high": 15,
+    "medium": 8,
+    "low": 3,
+    "info": 1,
+    "informational": 1
+  },
+  "maxDeductionPerCategory": 100,
+  "baselineScore": 100
+}

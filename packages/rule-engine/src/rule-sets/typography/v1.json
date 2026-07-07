@@ -1,0 +1,9 @@
+{
+  "version": "typography/v1",
+  "minimumBodyFontSizePx": 12,
+  "minimumCaptionFontSizePx": 10,
+  "minimumLineHeightRatio": 1.5,
+  "maxFontFamiliesPerRoleGroup": 1,
+  "hierarchyMinSizeSteps": 2,
+  "displayFontFamilies": ["Pacifico", "Lobster", "Brush Script MT"]
+}

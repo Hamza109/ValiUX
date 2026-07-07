@@ -1,0 +1,101 @@
+@startuml application-flow
+title AI UX Validator Platform - Phase 1 Application Flow
+skinparam backgroundColor #FEFEFE
+skinparam shadowing false
+
+actor "Designer / PM\n(BRD §5)" as User
+participant "Web Client\n(BRD §6)" as UI
+participant "API Gateway\n(GR-030)" as API
+participant "Auth Service\n(BRD §7.1)" as Auth
+participant "Validation Orchestrator\n(BRD §14)" as Orch
+participant "Figma Connector\n(BRD §7.2)" as Figma
+participant "Design Extraction\n(BRD §7.3)" as Extract
+participant "Component Classifier\n(BRD §7.4)" as Classify
+participant "Rule Engine\n(BRD §7.5)" as Rules
+participant "AI Review Service\n(BRD §7.6)" as AI
+participant "Scoring Engine\n(BRD §7.7)" as Score
+participant "Reporting Service\n(BRD §7.9)" as Report
+database "Persistence\n(BRD §8 Security)" as DB
+
+== Authentication ==
+User -> UI: Open application
+UI -> API: Login request
+API -> Auth: Authenticate credentials
+alt Authentication success
+  Auth --> API: Session / token
+  API --> UI: Authenticated session
+  UI --> User: Show dashboard / URL input
+else Authentication failure
+  Auth --> API: Error
+  API --> UI: Meaningful error (GR-012)
+  UI --> User: Display error message
+end
+
+== Submit Figma URL ==
+User -> UI: Paste Figma file or frame URL
+UI -> API: POST /validations (figmaUrl)
+API -> Auth: Verify authenticated (GR-030)
+API -> Orch: Create validation job
+
+Orch -> Orch: Validate URL format
+Orch -> Orch: Extract File ID and Node ID (BRD §7.2)
+
+alt Invalid URL
+  Orch --> API: Validation error
+  API --> UI: Meaningful error (BRD §7.2, GR-012)
+  UI --> User: Display error
+else Valid URL
+  Orch -> DB: Persist job (status: queued)
+  API --> UI: Job ID + status
+  UI --> User: Show loading state (GR-011)
+end
+
+== Async Validation Pipeline (target < 30s, BRD §8) ==
+Orch -> Figma: Fetch frame data via Figma API
+alt Figma auth / API failure
+  Figma --> Orch: Error
+  Orch -> Orch: Retry if applicable (BRD §8 Reliability)
+  Orch -> DB: Update job (failed)
+  Orch --> UI: Poll / push failure status
+  UI --> User: Meaningful error (BRD §7.2)
+else Success
+  Figma --> Orch: Raw design JSON
+  Orch -> Extract: Parse hierarchy
+  Extract --> Orch: Normalized design model
+  Orch -> Classify: Classify UI components (BRD §7.4)
+  Classify --> Orch: Classified component tree
+  Orch -> Rules: Execute modular UX rules (BRD §7.5, §9)
+  Rules --> Orch: Rule findings
+  Orch -> AI: Review design (grounded with extraction + rules, BRD §10, §12)
+  AI --> Orch: AI findings + explanations
+  Orch -> Score: Calculate category scores 0-100 (BRD §7.7)
+  Score --> Orch: Scores + prioritized issues (BRD §7.8)
+  Orch -> Report: Build report payload (BRD §7.9)
+  Report -> DB: Store report (ephemeral design per consent policy)
+  Orch -> DB: Update job (completed)
+end
+
+== Interactive Report (target load < 5s, BRD §8) ==
+User -> UI: Open report view
+UI -> API: GET /reports/{reportId}
+API -> Report: Fetch report
+Report -> DB: Load report data
+Report --> API: Report JSON
+API --> UI: Report payload
+UI --> User: Interactive report\n(scores, issues, strengths, recommendations)
+
+== Export ==
+opt User exports report
+  User -> UI: Export PDF or JSON
+  alt JSON export
+    UI -> API: GET /reports/{reportId}/export?format=json
+    API --> UI: JSON file
+  else PDF export
+    UI -> API: GET /reports/{reportId}/export?format=pdf
+    API -> Report: Generate PDF from report data
+    Report --> UI: PDF file
+  end
+  UI --> User: Download file
+end
+
+@enduml

@@ -1,0 +1,40 @@
+{
+  "interactive": {
+    "fileId": "file-form",
+    "rootNodeId": "203:100",
+    "hierarchyRootNodeId": "203:100",
+    "classifiedComponents": [
+      {
+        "nodeId": "203:110",
+        "componentType": "input_field",
+        "name": "Email",
+        "parentNodeId": "203:100",
+        "classificationMethod": "instance_match",
+        "componentId": "300:1000",
+        "formGroupId": "fg-4"
+      }
+    ],
+    "formGroupings": [
+      {
+        "formGroupId": "fg-4",
+        "containerNodeId": "203:100",
+        "memberNodeIds": ["203:110"]
+      }
+    ],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-form",
+    "rootNodeId": "203:100",
+    "hierarchyRootNodeId": "203:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-form",
+    "rootNodeId": "203:100",
+    "hierarchyRootNodeId": "203:100",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

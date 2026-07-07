@@ -1,0 +1,20 @@
+{
+  "name": "ux-validator",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run start:dev -w @ux-validator/api",
+    "dev:web": "npm run dev -w @ux-validator/web",
+    "build": "npm run build -w @ux-validator/shared-types && npm run build -w @ux-validator/figma-connector && npm run build -w @ux-validator/design-extractor && npm run build -w @ux-validator/component-classifier && npm run build -w @ux-validator/rule-engine && npm run build -w @ux-validator/ai-review && npm run build -w @ux-validator/scoring && npm run build -w @ux-validator/report-builder && npm run build -w @ux-validator/api && npm run build -w @ux-validator/worker && npm run build -w @ux-validator/web",
+    "test": "npm run test -w @ux-validator/rule-engine && npm run test -w @ux-validator/ai-review && npm run test -w @ux-validator/scoring && npm run test -w @ux-validator/report-builder && npm run test -w @ux-validator/api && npm run test -w @ux-validator/worker && npm run test -w @ux-validator/web",
+    "lint": "npm run lint -w @ux-validator/api && npm run lint -w @ux-validator/web",
+    "db:up": "docker compose -f infra/docker-compose.yml up -d",
+    "db:down": "docker compose -f infra/docker-compose.yml down"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

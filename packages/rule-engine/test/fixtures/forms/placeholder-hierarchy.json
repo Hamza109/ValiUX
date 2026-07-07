@@ -1,0 +1,31 @@
+{
+  "fileId": "file-form",
+  "rootNodeId": "201:100",
+  "nodes": [
+    {
+      "id": "201:100",
+      "name": "Form",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["201:105", "201:110"],
+      "depth": 0
+    },
+    {
+      "id": "201:105",
+      "name": "Email Label",
+      "type": "FRAME",
+      "parentId": "201:100",
+      "childIds": [],
+      "depth": 1
+    },
+    {
+      "id": "201:110",
+      "name": "Enter your email placeholder",
+      "type": "FRAME",
+      "parentId": "201:100",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "extractedAt": "2026-07-06T00:00:00.000Z"
+}

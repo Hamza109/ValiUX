@@ -1,0 +1,14 @@
+{
+  "fixtures": {
+    "classification": "content/terse-button-label-classification.json",
+    "hierarchy": "content/terse-button-label-hierarchy.json",
+    "typography": "content/terse-button-label-typography.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "content.clarity.label_too_short",
+      "category": "Content",
+      "nodeIds": ["700:1200"]
+    }
+  ]
+}

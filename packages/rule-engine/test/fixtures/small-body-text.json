@@ -1,0 +1,26 @@
+{
+  "fileId": "file-a11y-text",
+  "rootNodeId": "80:100",
+  "hierarchyRootNodeId": "80:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "80:110",
+      "name": "Body Copy",
+      "parentNodeId": "80:100",
+      "fontFamily": "Inter",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "characters": "This body text is below the accessibility minimum."
+    },
+    {
+      "nodeId": "80:120",
+      "name": "Page Heading",
+      "parentNodeId": "80:100",
+      "fontFamily": "Inter",
+      "fontSize": 10,
+      "fontWeight": 700,
+      "characters": "Heading excluded from accessibility text size rule"
+    }
+  ]
+}

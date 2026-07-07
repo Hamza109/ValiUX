@@ -1,0 +1,17 @@
+{
+  "fileId": "file-content",
+  "rootNodeId": "700:1000",
+  "hierarchyRootNodeId": "700:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "700:1410",
+      "name": "Section Title",
+      "parentNodeId": "700:1400",
+      "fontFamily": "Inter",
+      "fontSize": 32,
+      "fontWeight": 700,
+      "characters": "This is an intentionally verbose heading that goes on and on with far too much detail for a single title line and should be shortened into a concise headline for better scannability in the interface."
+    }
+  ]
+}

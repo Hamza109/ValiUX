@@ -1,0 +1,114 @@
+{
+  "fixtures": [
+    {
+      "file": "list-instances.json",
+      "list": ["300:1100"],
+      "table": [],
+      "badge": [],
+      "chip": [],
+      "alert": [],
+      "avatar": [],
+      "image": [],
+      "icon": []
+    },
+    {
+      "file": "table-instances.json",
+      "list": [],
+      "table": ["301:1100"],
+      "badge": [],
+      "chip": [],
+      "alert": [],
+      "avatar": [],
+      "image": [],
+      "icon": []
+    },
+    {
+      "file": "badge-instances.json",
+      "list": [],
+      "table": [],
+      "badge": ["302:1100"],
+      "chip": [],
+      "alert": [],
+      "avatar": [],
+      "image": [],
+      "icon": []
+    },
+    {
+      "file": "chip-instances.json",
+      "list": [],
+      "table": [],
+      "badge": [],
+      "chip": ["303:1100"],
+      "alert": [],
+      "avatar": [],
+      "image": [],
+      "icon": []
+    },
+    {
+      "file": "alert-banner-instances.json",
+      "list": [],
+      "table": [],
+      "badge": [],
+      "chip": [],
+      "alert": ["304:1100"],
+      "avatar": [],
+      "image": [],
+      "icon": []
+    },
+    {
+      "file": "avatar-instances.json",
+      "list": [],
+      "table": [],
+      "badge": [],
+      "chip": [],
+      "alert": [],
+      "avatar": ["305:1100"],
+      "image": [],
+      "icon": []
+    },
+    {
+      "file": "image-media-entries.json",
+      "list": [],
+      "table": [],
+      "badge": [],
+      "chip": [],
+      "alert": [],
+      "avatar": [],
+      "image": ["306:1100"],
+      "icon": []
+    },
+    {
+      "file": "icon-media-entries.json",
+      "list": [],
+      "table": [],
+      "badge": [],
+      "chip": [],
+      "alert": [],
+      "avatar": [],
+      "image": [],
+      "icon": ["307:1100"]
+    },
+    {
+      "file": "avatar-vs-image-conflict.json",
+      "list": [],
+      "table": [],
+      "badge": [],
+      "chip": [],
+      "alert": [],
+      "avatar": ["308:1100"],
+      "image": [],
+      "icon": []
+    },
+    {
+      "file": "no-content-patterns.json",
+      "list": [],
+      "table": [],
+      "badge": [],
+      "chip": [],
+      "alert": [],
+      "avatar": [],
+      "image": [],
+      "icon": []
+    }
+  ]
+}

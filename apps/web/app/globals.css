@@ -1,0 +1,78 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* ─────────────────────────────────────────────
+   UX Validator Design Tokens
+   Brand: "Iris" — confident indigo-violet
+   Neutrals: "Ink" — cool, slightly blue slate
+   ───────────────────────────────────────────── */
+:root {
+  /* Brand (Iris) */
+  --brand-50: 245 243 255;
+  --brand-100: 237 233 254;
+  --brand-200: 221 214 254;
+  --brand-300: 196 181 253;
+  --brand-400: 167 139 250;
+  --brand-500: 124 92 246;
+  --brand-600: 105 66 235;
+  --brand-700: 91 48 214;
+  --brand-800: 76 39 176;
+  --brand-900: 63 34 143;
+
+  /* Ink (neutrals) */
+  --ink-50: 248 250 252;
+  --ink-100: 241 245 249;
+  --ink-200: 226 232 240;
+  --ink-300: 203 213 225;
+  --ink-400: 148 163 184;
+  --ink-500: 100 116 139;
+  --ink-600: 71 85 105;
+  --ink-700: 51 65 85;
+  --ink-800: 30 41 59;
+  --ink-900: 15 23 42;
+  --ink-950: 10 14 26;
+
+  /* Surfaces */
+  --surface: 255 255 255;
+  --surface-raised: 255 255 255;
+  --surface-sunken: 244 246 251;
+
+  /* Shape */
+  --radius-card: 1rem;
+  --radius-control: 0.625rem;
+}
+
+body {
+  @apply bg-surface-sunken text-ink-900 antialiased;
+}
+
+.dashboard-main {
+  background-color: rgb(var(--surface-sunken));
+  background-image:
+    radial-gradient(circle at 1px 1px, rgb(var(--ink-400) / 0.14) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.2s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .animate-fade-up,
+  .animate-shimmer {
+    animation: none;
+  }
+}

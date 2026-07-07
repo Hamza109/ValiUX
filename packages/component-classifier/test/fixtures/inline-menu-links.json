@@ -1,0 +1,24 @@
+{
+  "description": "Inline navigation link group",
+  "rootNodeId": "203:1000",
+  "instances": [],
+  "definitions": [],
+  "hierarchyNodes": [
+    {
+      "id": "203:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["203:1100"],
+      "depth": 0
+    },
+    {
+      "id": "203:1100",
+      "name": "Nav Menu Links",
+      "type": "GROUP",
+      "parentId": "203:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

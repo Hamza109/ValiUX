@@ -1,0 +1,10 @@
+{
+  "fixture": "overlapping-elements.json",
+  "expectedFindings": [
+    {
+      "ruleId": "layout.whitespace.overlap",
+      "category": "Layout",
+      "nodeIds": ["30:110"]
+    }
+  ]
+}

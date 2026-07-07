@@ -1,0 +1,14 @@
+{
+  "fixtures": {
+    "classification": "navigation/tab-nav-classification.json",
+    "hierarchy": "navigation/tab-nav-hierarchy.json",
+    "layout": "navigation/undersized-nav-item-layout.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "navigation.touch_target.below_minimum",
+      "category": "Navigation",
+      "nodeIds": ["500:1110", "500:1120"]
+    }
+  ]
+}

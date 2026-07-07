@@ -1,0 +1,1 @@
+export const visualHierarchyPrompt = `Evaluate visual hierarchy: heading scale, emphasis balance, scan path, and whether primary content stands out from supporting elements. Reference any visual hierarchy or typography-related rule findings.`;

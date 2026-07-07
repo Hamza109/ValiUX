@@ -1,0 +1,35 @@
+{
+  "fileId": "file-heuristics",
+  "rootNodeId": "900:1000",
+  "hierarchyRootNodeId": "900:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "900:1310",
+      "name": "Primary CTA One",
+      "parentNodeId": "900:1300",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "characters": "Save"
+    },
+    {
+      "nodeId": "900:1320",
+      "name": "Primary CTA Two",
+      "parentNodeId": "900:1300",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "characters": "Submit"
+    },
+    {
+      "nodeId": "900:1330",
+      "name": "Primary CTA Three",
+      "parentNodeId": "900:1300",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "characters": "Continue"
+    }
+  ]
+}

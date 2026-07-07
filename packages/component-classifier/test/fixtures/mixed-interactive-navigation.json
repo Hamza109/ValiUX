@@ -1,0 +1,58 @@
+{
+  "description": "Mixed interactive and navigation components for composer test",
+  "rootNodeId": "211:1000",
+  "instances": [
+    {
+      "instanceNodeId": "211:1100",
+      "name": "Submit",
+      "componentId": "211:3000",
+      "parentNodeId": "211:1000",
+      "overrides": []
+    },
+    {
+      "instanceNodeId": "211:1200",
+      "name": "App Navbar",
+      "componentId": "211:3100",
+      "parentNodeId": "211:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "211:3000",
+      "name": "Button / Submit",
+      "nodeType": "COMPONENT"
+    },
+    {
+      "componentNodeId": "211:3100",
+      "name": "Navbar / App",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "211:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["211:1100", "211:1200"],
+      "depth": 0
+    },
+    {
+      "id": "211:1100",
+      "name": "Submit",
+      "type": "FRAME",
+      "parentId": "211:1000",
+      "childIds": [],
+      "depth": 1
+    },
+    {
+      "id": "211:1200",
+      "name": "App Navbar",
+      "type": "FRAME",
+      "parentId": "211:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

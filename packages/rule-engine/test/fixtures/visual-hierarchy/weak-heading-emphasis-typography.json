@@ -1,0 +1,26 @@
+{
+  "fileId": "file-vh",
+  "rootNodeId": "600:1000",
+  "hierarchyRootNodeId": "600:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "600:1110",
+      "name": "Page Heading",
+      "parentNodeId": "600:1100",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": 500,
+      "characters": "Welcome"
+    },
+    {
+      "nodeId": "600:1120",
+      "name": "Body Copy",
+      "parentNodeId": "600:1100",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "characters": "Intro paragraph text."
+    }
+  ]
+}

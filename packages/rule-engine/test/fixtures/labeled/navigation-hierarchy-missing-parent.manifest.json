@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "navigation/orphan-nav-classification.json",
+    "hierarchy": "navigation/orphan-nav-item-hierarchy.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "navigation.hierarchy.missing_parent",
+      "category": "Navigation",
+      "nodeIds": ["520:1200"]
+    }
+  ]
+}

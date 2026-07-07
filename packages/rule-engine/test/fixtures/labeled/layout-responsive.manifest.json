@@ -1,0 +1,10 @@
+{
+  "fixture": "conflicting-constraints.json",
+  "expectedFindings": [
+    {
+      "ruleId": "layout.responsive.conflicting_sizing",
+      "category": "Layout",
+      "nodeIds": ["40:110"]
+    }
+  ]
+}

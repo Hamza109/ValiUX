@@ -1,0 +1,38 @@
+{
+  "description": "Dialog vs modal naming conflict resolved by instance match",
+  "rootNodeId": "209:1000",
+  "instances": [
+    {
+      "instanceNodeId": "209:1100",
+      "name": "Modal Dialog",
+      "componentId": "209:3000",
+      "parentNodeId": "209:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "209:3000",
+      "name": "Modal / Fullscreen",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "209:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["209:1100"],
+      "depth": 0
+    },
+    {
+      "id": "209:1100",
+      "name": "Modal Dialog",
+      "type": "FRAME",
+      "parentId": "209:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

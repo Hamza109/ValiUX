@@ -1,0 +1,32 @@
+{
+  "interactive": {
+    "fileId": "file-content",
+    "rootNodeId": "700:1000",
+    "hierarchyRootNodeId": "700:1000",
+    "classifiedComponents": [
+      {
+        "nodeId": "700:1100",
+        "componentType": "button",
+        "name": "Icon Only Button",
+        "parentNodeId": "700:1000",
+        "classificationMethod": "heuristic"
+      }
+    ],
+    "formGroupings": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-content",
+    "rootNodeId": "700:1000",
+    "hierarchyRootNodeId": "700:1000",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-content",
+    "rootNodeId": "700:1000",
+    "hierarchyRootNodeId": "700:1000",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

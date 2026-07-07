@@ -1,0 +1,35 @@
+{
+  "fileId": "file-nav",
+  "rootNodeId": "500:1000",
+  "hierarchyRootNodeId": "500:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "500:1110",
+      "name": "Tab One",
+      "parentNodeId": "500:1100",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "characters": "One"
+    },
+    {
+      "nodeId": "500:1120",
+      "name": "Tab Two",
+      "parentNodeId": "500:1100",
+      "fontFamily": "Inter",
+      "fontSize": 18,
+      "fontWeight": 700,
+      "characters": "Two"
+    },
+    {
+      "nodeId": "500:1130",
+      "name": "Tab Three",
+      "parentNodeId": "500:1100",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "characters": "Three"
+    }
+  ]
+}

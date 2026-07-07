@@ -1,0 +1,25 @@
+{
+  "fileId": "file-btn",
+  "rootNodeId": "301:100",
+  "hierarchyRootNodeId": "301:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "301:110",
+      "name": "Ghost CTA",
+      "parentNodeId": "301:100",
+      "usage": "fill",
+      "paintType": "SOLID",
+      "color": { "hex": "#BBBBBB", "rgba": { "r": 187, "g": 187, "b": 187, "a": 1 }, "opacity": 1 }
+    },
+    {
+      "nodeId": "301:100",
+      "name": "Screen",
+      "parentNodeId": null,
+      "usage": "fill",
+      "paintType": "SOLID",
+      "color": { "hex": "#CCCCCC", "rgba": { "r": 204, "g": 204, "b": 204, "a": 1 }, "opacity": 1 }
+    }
+  ],
+  "contrastPairs": []
+}

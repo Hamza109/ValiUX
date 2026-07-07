@@ -1,0 +1,41 @@
+{
+  "interactive": {
+    "fileId": "file-consistency",
+    "rootNodeId": "800:1000",
+    "hierarchyRootNodeId": "800:1000",
+    "classifiedComponents": [
+      {
+        "nodeId": "800:1110",
+        "componentType": "button",
+        "name": "Primary Button A",
+        "parentNodeId": "800:1000",
+        "classificationMethod": "instance_match",
+        "componentId": "800:3000"
+      },
+      {
+        "nodeId": "800:1120",
+        "componentType": "button",
+        "name": "Primary Button B",
+        "parentNodeId": "800:1000",
+        "classificationMethod": "instance_match",
+        "componentId": "800:3000"
+      }
+    ],
+    "formGroupings": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-consistency",
+    "rootNodeId": "800:1000",
+    "hierarchyRootNodeId": "800:1000",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-consistency",
+    "rootNodeId": "800:1000",
+    "hierarchyRootNodeId": "800:1000",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

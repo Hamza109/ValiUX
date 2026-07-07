@@ -1,0 +1,23 @@
+{
+  "name": "@ux-validator/scoring",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "@ux-validator/ai-review": "0.1.0",
+    "@ux-validator/rule-engine": "0.1.0"
+  },
+  "scripts": {
+    "build": "tsc && cp -r src/config dist/",
+    "clean": "rm -rf dist",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.10.5",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.7.3"
+  }
+}

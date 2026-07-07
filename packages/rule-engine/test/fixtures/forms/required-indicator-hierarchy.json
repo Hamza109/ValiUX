@@ -1,0 +1,23 @@
+{
+  "fileId": "file-form",
+  "rootNodeId": "202:100",
+  "nodes": [
+    {
+      "id": "202:100",
+      "name": "Form",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["202:110"],
+      "depth": 0
+    },
+    {
+      "id": "202:110",
+      "name": "Email*",
+      "type": "FRAME",
+      "parentId": "202:100",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "extractedAt": "2026-07-06T00:00:00.000Z"
+}

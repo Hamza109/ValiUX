@@ -1,0 +1,47 @@
+{
+  "rootNodeId": "308:1000",
+  "instances": [
+    {
+      "instanceNodeId": "308:1100",
+      "name": "Profile Avatar",
+      "componentId": "308:3000",
+      "parentNodeId": "308:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "308:3000",
+      "name": "Avatar / User",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "308:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["308:1100"],
+      "depth": 0
+    },
+    {
+      "id": "308:1100",
+      "name": "Profile Avatar",
+      "type": "FRAME",
+      "parentId": "308:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "mediaEntries": [
+    {
+      "nodeId": "308:1100",
+      "name": "Profile Avatar",
+      "parentNodeId": "308:1000",
+      "mediaKind": "image",
+      "width": 48,
+      "height": 48
+    }
+  ]
+}

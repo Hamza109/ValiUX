@@ -1,0 +1,78 @@
+{
+  "rootNodeId": "310:1000",
+  "instances": [
+    {
+      "instanceNodeId": "310:1100",
+      "name": "Submit",
+      "componentId": "310:3000",
+      "parentNodeId": "310:1000",
+      "overrides": []
+    },
+    {
+      "instanceNodeId": "310:1200",
+      "name": "App Navbar",
+      "componentId": "310:3100",
+      "parentNodeId": "310:1000",
+      "overrides": []
+    },
+    {
+      "instanceNodeId": "310:1300",
+      "name": "Product List",
+      "componentId": "310:3200",
+      "parentNodeId": "310:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "310:3000",
+      "name": "Button / Submit",
+      "nodeType": "COMPONENT"
+    },
+    {
+      "componentNodeId": "310:3100",
+      "name": "Navbar / App",
+      "nodeType": "COMPONENT"
+    },
+    {
+      "componentNodeId": "310:3200",
+      "name": "List / Products",
+      "nodeType": "COMPONENT"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "310:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["310:1100", "310:1200", "310:1300"],
+      "depth": 0
+    },
+    {
+      "id": "310:1100",
+      "name": "Submit",
+      "type": "FRAME",
+      "parentId": "310:1000",
+      "childIds": [],
+      "depth": 1
+    },
+    {
+      "id": "310:1200",
+      "name": "App Navbar",
+      "type": "FRAME",
+      "parentId": "310:1000",
+      "childIds": [],
+      "depth": 1
+    },
+    {
+      "id": "310:1300",
+      "name": "Product List",
+      "type": "FRAME",
+      "parentId": "310:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "mediaEntries": []
+}

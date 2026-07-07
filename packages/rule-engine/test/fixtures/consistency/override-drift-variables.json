@@ -1,0 +1,42 @@
+{
+  "fileId": "file-consistency",
+  "rootNodeId": "800:1000",
+  "hierarchyRootNodeId": "800:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "bindings": [],
+  "instances": [
+    {
+      "instanceNodeId": "800:1210",
+      "name": "Card / Default A",
+      "componentId": "800:3100",
+      "parentNodeId": "800:1000",
+      "overrides": [
+        {
+          "propertyName": "Title#800:1",
+          "type": "TEXT",
+          "value": "Welcome back"
+        }
+      ]
+    },
+    {
+      "instanceNodeId": "800:1220",
+      "name": "Card / Default B",
+      "componentId": "800:3100",
+      "parentNodeId": "800:1000",
+      "overrides": [
+        {
+          "propertyName": "Title#800:1",
+          "type": "TEXT",
+          "value": "Goodbye"
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "800:3100",
+      "name": "Card / Default",
+      "nodeType": "COMPONENT"
+    }
+  ]
+}

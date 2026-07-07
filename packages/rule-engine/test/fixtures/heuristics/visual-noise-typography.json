@@ -1,0 +1,89 @@
+{
+  "fileId": "file-heuristics",
+  "rootNodeId": "900:1000",
+  "hierarchyRootNodeId": "900:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "900:1710",
+      "name": "Action One Label",
+      "parentNodeId": "900:1700",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "characters": "Edit"
+    },
+    {
+      "nodeId": "900:1720",
+      "name": "Action Two Label",
+      "parentNodeId": "900:1700",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "characters": "Share"
+    },
+    {
+      "nodeId": "900:1730",
+      "name": "Action Three Label",
+      "parentNodeId": "900:1700",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "characters": "Export"
+    },
+    {
+      "nodeId": "900:1740",
+      "name": "Section Heading",
+      "parentNodeId": "900:1700",
+      "fontFamily": "Inter",
+      "fontSize": 24,
+      "fontWeight": 700,
+      "characters": "Overview"
+    },
+    {
+      "nodeId": "900:1750",
+      "name": "Card Title",
+      "parentNodeId": "900:1700",
+      "fontFamily": "Inter",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "characters": "Details"
+    },
+    {
+      "nodeId": "900:1760",
+      "name": "Panel Header",
+      "parentNodeId": "900:1700",
+      "fontFamily": "Inter",
+      "fontSize": 18,
+      "fontWeight": 700,
+      "characters": "Actions"
+    },
+    {
+      "nodeId": "900:1770",
+      "name": "Block Heading",
+      "parentNodeId": "900:1700",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": 700,
+      "characters": "Summary"
+    },
+    {
+      "nodeId": "900:1780",
+      "name": "Row Title",
+      "parentNodeId": "900:1700",
+      "fontFamily": "Inter",
+      "fontSize": 15,
+      "fontWeight": 700,
+      "characters": "Metrics"
+    },
+    {
+      "nodeId": "900:1790",
+      "name": "Column Header",
+      "parentNodeId": "900:1700",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 700,
+      "characters": "Status"
+    }
+  ]
+}

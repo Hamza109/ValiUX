@@ -1,0 +1,14 @@
+{
+  "fixtures": {
+    "classification": "content/missing-interactive-label-classification.json",
+    "hierarchy": "content/missing-interactive-label-hierarchy.json",
+    "typography": "content/missing-interactive-label-typography.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "content.clarity.label_missing",
+      "category": "Content",
+      "nodeIds": ["700:1100"]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "fileId": "file-nav",
+  "rootNodeId": "500:1000",
+  "hierarchyRootNodeId": "500:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "500:1110",
+      "name": "Tab One",
+      "parentNodeId": "500:1100",
+      "x": 0,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "nodeId": "500:1120",
+      "name": "Tab Two",
+      "parentNodeId": "500:1100",
+      "x": 40,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    }
+  ]
+}

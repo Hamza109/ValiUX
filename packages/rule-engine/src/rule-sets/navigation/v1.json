@@ -1,0 +1,8 @@
+{
+  "version": "navigation/v1",
+  "minTouchTargetPx": 44,
+  "maxMenuDepth": 3,
+  "spacingTolerancePx": 4,
+  "styleTolerancePx": 1,
+  "activeStateVariantNames": ["active", "selected", "current"]
+}

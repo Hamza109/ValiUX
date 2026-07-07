@@ -1,0 +1,35 @@
+{
+  "fileId": "file-clean",
+  "rootNodeId": "50:100",
+  "hierarchyRootNodeId": "50:100",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "50:110",
+      "name": "Primary CTA",
+      "parentNodeId": "50:100",
+      "usage": "fill",
+      "paintType": "SOLID",
+      "color": { "hex": "#0066CC", "rgba": { "r": 0, "g": 102, "b": 204, "a": 1 }, "opacity": 1 }
+    },
+    {
+      "nodeId": "50:120",
+      "name": "Label",
+      "parentNodeId": "50:100",
+      "usage": "text",
+      "paintType": "SOLID",
+      "color": { "hex": "#6B7280", "rgba": { "r": 107, "g": 114, "b": 128, "a": 1 }, "opacity": 1 }
+    }
+  ],
+  "contrastPairs": [
+    {
+      "pairId": "pair-clean",
+      "textNodeId": "50:120",
+      "foregroundNodeId": "50:120",
+      "backgroundNodeId": "50:100",
+      "foregroundColor": { "hex": "#1A1A1A", "rgba": { "r": 26, "g": 26, "b": 26, "a": 1 }, "opacity": 1 },
+      "backgroundColor": { "hex": "#FFFFFF", "rgba": { "r": 255, "g": 255, "b": 255, "a": 1 }, "opacity": 1 },
+      "pairType": "text-on-background"
+    }
+  ]
+}

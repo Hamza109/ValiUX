@@ -1,0 +1,13 @@
+{
+  "fixtures": {
+    "classification": "heuristics/icon-only-cluster-classification.json",
+    "typography": "heuristics/icon-only-cluster-typography.json"
+  },
+  "expectedFindings": [
+    {
+      "ruleId": "heuristics.recognition.icon_only_cluster",
+      "category": "UX Heuristics",
+      "nodeIds": ["900:1410"]
+    }
+  ]
+}

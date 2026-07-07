@@ -1,0 +1,26 @@
+{
+  "fileId": "file-consistency",
+  "rootNodeId": "800:1000",
+  "hierarchyRootNodeId": "800:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "800:1311",
+      "name": "Button Label A",
+      "parentNodeId": "800:1310",
+      "fontFamily": "Inter",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "characters": "Save"
+    },
+    {
+      "nodeId": "800:1321",
+      "name": "Button Label B",
+      "parentNodeId": "800:1320",
+      "fontFamily": "Inter",
+      "fontSize": 18,
+      "fontWeight": 600,
+      "characters": "Cancel"
+    }
+  ]
+}

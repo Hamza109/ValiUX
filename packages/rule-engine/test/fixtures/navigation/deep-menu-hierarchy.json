@@ -1,0 +1,55 @@
+{
+  "fileId": "file-nav",
+  "rootNodeId": "510:1000",
+  "nodes": [
+    {
+      "id": "510:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["510:1100"],
+      "depth": 0
+    },
+    {
+      "id": "510:1100",
+      "name": "Deep Menu",
+      "type": "FRAME",
+      "parentId": "510:1000",
+      "childIds": ["510:1110"],
+      "depth": 1
+    },
+    {
+      "id": "510:1110",
+      "name": "Level 1",
+      "type": "FRAME",
+      "parentId": "510:1100",
+      "childIds": ["510:1120"],
+      "depth": 2
+    },
+    {
+      "id": "510:1120",
+      "name": "Level 2",
+      "type": "FRAME",
+      "parentId": "510:1110",
+      "childIds": ["510:1130"],
+      "depth": 3
+    },
+    {
+      "id": "510:1130",
+      "name": "Level 3",
+      "type": "FRAME",
+      "parentId": "510:1120",
+      "childIds": ["510:1140"],
+      "depth": 4
+    },
+    {
+      "id": "510:1140",
+      "name": "Level 4",
+      "type": "FRAME",
+      "parentId": "510:1130",
+      "childIds": [],
+      "depth": 5
+    }
+  ],
+  "extractedAt": "2026-07-06T00:00:00.000Z"
+}

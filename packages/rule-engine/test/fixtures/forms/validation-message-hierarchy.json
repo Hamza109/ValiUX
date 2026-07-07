@@ -1,0 +1,31 @@
+{
+  "fileId": "file-form",
+  "rootNodeId": "204:100",
+  "nodes": [
+    {
+      "id": "204:100",
+      "name": "Login Form",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["204:110", "204:120"],
+      "depth": 0
+    },
+    {
+      "id": "204:110",
+      "name": "Email",
+      "type": "FRAME",
+      "parentId": "204:100",
+      "childIds": [],
+      "depth": 1
+    },
+    {
+      "id": "204:120",
+      "name": "Password",
+      "type": "FRAME",
+      "parentId": "204:100",
+      "childIds": [],
+      "depth": 1
+    }
+  ],
+  "extractedAt": "2026-07-06T00:00:00.000Z"
+}

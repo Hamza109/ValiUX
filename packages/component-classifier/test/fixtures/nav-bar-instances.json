@@ -1,0 +1,39 @@
+{
+  "description": "Design-system Navbar component instance",
+  "rootNodeId": "200:1000",
+  "instances": [
+    {
+      "instanceNodeId": "200:1100",
+      "name": "App Header",
+      "componentId": "200:3000",
+      "parentNodeId": "200:1000",
+      "overrides": []
+    }
+  ],
+  "definitions": [
+    {
+      "componentNodeId": "200:3000",
+      "name": "Navbar / Primary",
+      "nodeType": "COMPONENT",
+      "key": "navbar-primary"
+    }
+  ],
+  "hierarchyNodes": [
+    {
+      "id": "200:1000",
+      "name": "Screen",
+      "type": "FRAME",
+      "parentId": null,
+      "childIds": ["200:1100"],
+      "depth": 0
+    },
+    {
+      "id": "200:1100",
+      "name": "App Header",
+      "type": "FRAME",
+      "parentId": "200:1000",
+      "childIds": [],
+      "depth": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "fixture": "hierarchy-flat-sizes.json",
+  "expectedFindings": [
+    {
+      "ruleId": "typography.hierarchy.flat_scale",
+      "category": "Typography",
+      "nodeIds": ["20:110", "20:120"]
+    }
+  ]
+}

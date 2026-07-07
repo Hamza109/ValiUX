@@ -1,0 +1,32 @@
+{
+  "interactive": {
+    "fileId": "file-nav",
+    "rootNodeId": "520:1000",
+    "hierarchyRootNodeId": "520:1000",
+    "classifiedComponents": [],
+    "formGroupings": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "navigation": {
+    "fileId": "file-nav",
+    "rootNodeId": "520:1000",
+    "hierarchyRootNodeId": "520:1000",
+    "classifiedComponents": [
+      {
+        "nodeId": "520:1100",
+        "componentType": "tab",
+        "name": "Primary Tabs",
+        "parentNodeId": "520:1000",
+        "classificationMethod": "instance_match"
+      }
+    ],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "content": {
+    "fileId": "file-nav",
+    "rootNodeId": "520:1000",
+    "hierarchyRootNodeId": "520:1000",
+    "classifiedComponents": [],
+    "classifiedAt": "2026-07-06T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "140:1400",
+  "name": "Text Only Wireframe",
+  "type": "FRAME",
+  "absoluteBoundingBox": { "x": 0, "y": 0, "width": 375, "height": 200 },
+  "children": [
+    {
+      "id": "140:1410",
+      "name": "Headline",
+      "type": "TEXT",
+      "characters": "Welcome",
+      "absoluteBoundingBox": { "x": 16, "y": 16, "width": 200, "height": 32 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 24,
+        "fontWeight": 700
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "color": { "r": 0, "g": 0, "b": 0, "a": 1 }
+        }
+      ]
+    },
+    {
+      "id": "140:1420",
+      "name": "Body Copy",
+      "type": "TEXT",
+      "characters": "No images or icons in this frame.",
+      "absoluteBoundingBox": { "x": 16, "y": 56, "width": 280, "height": 20 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 14,
+        "fontWeight": 400
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "color": { "r": 0.4, "g": 0.4, "b": 0.4, "a": 1 }
+        }
+      ]
+    }
+  ]
+}

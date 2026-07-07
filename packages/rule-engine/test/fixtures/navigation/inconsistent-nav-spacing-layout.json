@@ -1,0 +1,35 @@
+{
+  "fileId": "file-nav",
+  "rootNodeId": "500:1000",
+  "hierarchyRootNodeId": "500:1000",
+  "extractedAt": "2026-07-06T00:00:00.000Z",
+  "entries": [
+    {
+      "nodeId": "500:1110",
+      "name": "Tab One",
+      "parentNodeId": "500:1100",
+      "x": 0,
+      "y": 0,
+      "width": 80,
+      "height": 44
+    },
+    {
+      "nodeId": "500:1120",
+      "name": "Tab Two",
+      "parentNodeId": "500:1100",
+      "x": 96,
+      "y": 0,
+      "width": 80,
+      "height": 44
+    },
+    {
+      "nodeId": "500:1130",
+      "name": "Tab Three",
+      "parentNodeId": "500:1100",
+      "x": 200,
+      "y": 0,
+      "width": 80,
+      "height": 44
+    }
+  ]
+}
